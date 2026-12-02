@@ -1,1 +1,329 @@
-PCFET0NUWVBFIGh0bWw+CjxodG1sIGxhbmc9ImVuIiBkaXI9ImF1dG8iIGRhdGEtdGhlbWU9ImF1dG8iPgoKPGhlYWQ+PG1ldGEgY2hhcnNldD0idXRmLTgiPgo8bWV0YSBodHRwLWVxdWl2PSJYLVVBLUNvbXBhdGlibGUiIGNvbnRlbnQ9IklFPWVkZ2UiPgo8bWV0YSBuYW1lPSJ2aWV3cG9ydCIgY29udGVudD0id2lkdGg9ZGV2aWNlLXdpZHRoLCBpbml0aWFsLXNjYWxlPTEsIHNocmluay10by1maXQ9bm8iPgo8bWV0YSBuYW1lPSJyb2JvdHMiIGNvbnRlbnQ9ImluZGV4LCBmb2xsb3ciPgo8dGl0bGU+QWJvdXQgTWUgfCBDaG9uZyBZYW5nIEppbmc8L3RpdGxlPgo8bWV0YSBuYW1lPSJrZXl3b3JkcyIgY29udGVudD0iIj4KPG1ldGEgbmFtZT0iZGVzY3JpcHRpb24iIGNvbnRlbnQ9Ik15IG5hbWUgaXMgR2FpIENob25neWFuZy4gSSB3YXMgYm9ybiBpbiAxOTg0IGluIFpoZW5nemhvdSwgSGVuYW4sIENoaW5hLiBJIGFtIGEgcHJvZ3JhbW1lci4KSSBzdGFydGVkIHdvcmtpbmcgYXQgMTguIEluIG15IHR3ZW50aWVzIEkgY2FtZSBhY3Jvc3MgdGhlIHBhdGggb2YgdGhlIHByYWN0aWNlLCBhbmQgZm9yIG1vcmUgdGhhbiB0ZW4geWVhcnMgSSBwcmFjdGljZWQgd2hpbGUgd29ya2luZy4gSW4gdGhlIHN1bW1lciBhbmQgYXV0dW1uIG9mIDIwMjAgSSBhdHRhaW5lZCB0aGUgRGFvLgpJbiAyMDIzIEkgd3JvdGUgdGhlIENob25nIFlhbmcgSmluZy4gVGhlIGZ1bGwgdGV4dCBpcyBvbiB0aGUgaG9tZSBwYWdlLiBBbiBvZmZsaW5lIFdvcmQgdmVyc2lvbiBpcyBhdmFpbGFibGUgZm9yIGRvd25sb2FkLiI+CjxtZXRhIG5hbWU9ImF1dGhvciIgY29udGVudD0iIj4KPGxpbmsgcmVsPSJjYW5vbmljYWwiIGhyZWY9Imh0dHBzOi8vd3d3LmNob25neWFuZ2ppbmcuY29tL2Fib3V0LW1lLyI+CjxsaW5rIGNyb3Nzb3JpZ2luPSJhbm9ueW1vdXMiIGhyZWY9Ii4uL2Fzc2V0cy9jc3Mvc3R5bGVzaGVldC45NWFlNmU5Njg5YmQwMDM3NDU2Mzc1NjI5ZjQxMWFjYmY4ZWQ3NmUwZTlhNzU5OTkwMGFkMjgxZjk1MjZkZWU2LmNzcyIgaW50ZWdyaXR5PSJzaGEyNTYtbGE1dWxvbTlBRGRGWTNWaW4wRWF5L2p0ZHVEcHAxbVpBSzBvSDVVbTN1WT0iIHJlbD0icHJlbG9hZCBzdHlsZXNoZWV0IiBhcz0ic3R5bGUiPgo8bGluayByZWw9Imljb24iIGhyZWY9Imh0dHBzOi8vd3d3LmNob25neWFuZ2ppbmcuY29tL2Zhdmljb24uaWNvIj4KPGxpbmsgcmVsPSJpY29uIiB0eXBlPSJpbWFnZS9wbmciIHNpemVzPSIxNngxNiIgaHJlZj0iaHR0cHM6Ly93d3cuY2hvbmd5YW5namluZy5jb20vZmF2aWNvbi0xNngxNi5wbmciPgo8bGluayByZWw9Imljb24iIHR5cGU9ImltYWdlL3BuZyIgc2l6ZXM9IjMyeDMyIiBocmVmPSJodHRwczovL3d3dy5jaG9uZ3lhbmdqaW5nLmNvbS9mYXZpY29uLTMyeDMyLnBuZyI+CjxsaW5rIHJlbD0iYXBwbGUtdG91Y2gtaWNvbiIgaHJlZj0iaHR0cHM6Ly93d3cuY2hvbmd5YW5namluZy5jb20vYXBwbGUtdG91Y2gtaWNvbi5wbmciPgo8bGluayByZWw9Im1hc2staWNvbiIgaHJlZj0iaHR0cHM6Ly93d3cuY2hvbmd5YW5namluZy5jb20vc2FmYXJpLXBpbm5lZC10YWIuc3ZnIj4KPG1ldGEgbmFtZT0idGhlbWUtY29sb3IiIGNvbnRlbnQ9IiMyZTJlMzMiPgo8bWV0YSBuYW1lPSJtc2FwcGxpY2F0aW9uLVRpbGVDb2xvciIgY29udGVudD0iIzJlMmUzMyI+CjxsaW5rIHJlbD0iYWx0ZXJuYXRlIiBocmVmbGFuZz0iZW4iIGhyZWY9Imh0dHBzOi8vd3d3LmNob25neWFuZ2ppbmcuY29tL2Fib3V0LW1lLyI+Cjxub3NjcmlwdD4KICAgIDxzdHlsZT4KICAgICAgICAjdGhlbWUtdG9nZ2xlLAogICAgICAgIC50b3AtbGluayB7CiAgICAgICAgICAgIGRpc3BsYXk6IG5vbmU7CiAgICAgICAgfQoKICAgIDwvc3R5bGU+CiAgICA8c3R5bGU+CiAgICAgICAgQG1lZGlhIChwcmVmZXJzLWNvbG9yLXNjaGVtZTogZGFyaykgewogICAgICAgICAgICA6cm9vdCB7CiAgICAgICAgICAgICAgICAtLXRoZW1lOiByZ2IoMjksIDMwLCAzMik7CiAgICAgICAgICAgICAgICAtLWVudHJ5OiByZ2IoNDYsIDQ2LCA1MSk7CiAgICAgICAgICAgICAgICAtLXByaW1hcnk6IHJnYigyMTgsIDIxOCwgMjE5KTsKICAgICAgICAgICAgICAgIC0tc2Vjb25kYXJ5OiByZ2IoMTU1LCAxNTYsIDE1Nyk7CiAgICAgICAgICAgICAgICAtLXRlcnRpYXJ5OiByZ2IoNjUsIDY2LCA2OCk7CiAgICAgICAgICAgICAgICAtLWNvbnRlbnQ6IHJnYigxOTYsIDE5NiwgMTk3KTsKICAgICAgICAgICAgICAgIC0tY29kZS1ibG9jay1iZzogcmdiKDQ2LCA0NiwgNTEpOwogICAgICAgICAgICAgICAgLS1jb2RlLWJnOiByZ2IoNTUsIDU2LCA2Mik7CiAgICAgICAgICAgICAgICAtLWJvcmRlcjogcmdiKDUxLCA1MSwgNTEpOwogICAgICAgICAgICAgICAgY29sb3Itc2NoZW1lOiBkYXJrOwogICAgICAgICAgICB9CgogICAgICAgICAgICAubGlzdCB7CiAgICAgICAgICAgICAgICBiYWNrZ3JvdW5kOiB2YXIoLS10aGVtZSk7CiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIC50b2MgewogICAgICAgICAgICAgICAgYmFja2dyb3VuZDogdmFyKC0tZW50cnkpOwogICAgICAgICAgICB9CiAgICAgICAgfQoKICAgIDwvc3R5bGU+Cjwvbm9zY3JpcHQ+CjxzY3JpcHQ+CiAgICBpZiAobG9jYWxTdG9yYWdlLmdldEl0ZW0oInByZWYtdGhlbWUiKSA9PT0gImRhcmsiKSB7CiAgICAgICAgZG9jdW1lbnQucXVlcnlTZWxlY3RvcigiaHRtbCIpLmRhdGFzZXQudGhlbWUgPSAnZGFyayc7CiAgICB9IGVsc2UgaWYgKGxvY2FsU3RvcmFnZS5nZXRJdGVtKCJwcmVmLXRoZW1lIikgPT09ICJsaWdodCIpIHsKICAgICAgIGRvY3VtZW50LnF1ZXJ5U2VsZWN0b3IoImh0bWwiKS5kYXRhc2V0LnRoZW1lID0gJ2xpZ2h0JzsKICAgIH0gZWxzZSBpZiAod2luZG93Lm1hdGNoTWVkaWEoJyhwcmVmZXJzLWNvbG9yLXNjaGVtZTogZGFyayknKS5tYXRjaGVzKSB7CiAgICAgICAgZG9jdW1lbnQucXVlcnlTZWxlY3RvcigiaHRtbCIpLmRhdGFzZXQudGhlbWUgPSAnZGFyayc7CiAgICB9IGVsc2UgewogICAgICAgIGRvY3VtZW50LnF1ZXJ5U2VsZWN0b3IoImh0bWwiKS5kYXRhc2V0LnRoZW1lID0gJ2xpZ2h0JzsKICAgIH0KCjwvc2NyaXB0Pgo8c2NyaXB0IGFzeW5jIHNyYz0iaHR0cHM6Ly93d3cuZ29vZ2xldGFnbWFuYWdlci5jb20vZ3RhZy9qcz9pZD1HLVc2SjVFUVRKUEYiPjwvc2NyaXB0Pgo8c2NyaXB0PgogIHdpbmRvdy5kYXRhTGF5ZXIgPSB3aW5kb3cuZGF0YUxheWVyIHx8IFtdOwogIGZ1bmN0aW9uIGd0YWcoKXtkYXRhTGF5ZXIucHVzaChhcmd1bWVudHMpO30KICBndGFnKCdqcycsIG5ldyBEYXRlKCkpOwogIGd0YWcoJ2NvbmZpZycsICdHLVc2SjVFUVRKUEYnKTsKPC9zY3JpcHQ+CjxtZXRhIHByb3BlcnR5PSJvZzp1cmwiIGNvbnRlbnQ9Imh0dHBzOi8vd3d3LmNob25neWFuZ2ppbmcuY29tL2Fib3V0LW1lLyI+CiAgPG1ldGEgcHJvcGVydHk9Im9nOnNpdGVfbmFtZSIgY29udGVudD0iQ2hvbmcgWWFuZyBKaW5nIj4KICA8bWV0YSBwcm9wZXJ0eT0ib2c6dGl0bGUiIGNvbnRlbnQ9IkFib3V0IE1lIj4KICA8bWV0YSBwcm9wZXJ0eT0ib2c6ZGVzY3JpcHRpb24iIGNvbnRlbnQ9Ik15IG5hbWUgaXMgR2FpIENob25neWFuZy4gSSB3YXMgYm9ybiBpbiAxOTg0IGluIFpoZW5nemhvdSwgSGVuYW4sIENoaW5hLiBJIGFtIGEgcHJvZ3JhbW1lci4KSSBzdGFydGVkIHdvcmtpbmcgYXQgMTguIEluIG15IHR3ZW50aWVzIEkgY2FtZSBhY3Jvc3MgdGhlIHBhdGggb2YgdGhlIHByYWN0aWNlLCBhbmQgZm9yIG1vcmUgdGhhbiB0ZW4geWVhcnMgSSBwcmFjdGljZWQgd2hpbGUgd29ya2luZy4gSW4gdGhlIHN1bW1lciBhbmQgYXV0dW1uIG9mIDIwMjAgSSBhdHRhaW5lZCB0aGUgRGFvLgpJbiAyMDIzIEkgd3JvdGUgdGhlIENob25nIFlhbmcgSmluZy4gVGhlIGZ1bGwgdGV4dCBpcyBvbiB0aGUgaG9tZSBwYWdlLiBBbiBvZmZsaW5lIFdvcmQgdmVyc2lvbiBpcyBhdmFpbGFibGUgZm9yIGRvd25sb2FkLiI+CiAgPG1ldGEgcHJvcGVydHk9Im9nOmxvY2FsZSIgY29udGVudD0iZW4iPgogIDxtZXRhIHByb3BlcnR5PSJvZzp0eXBlIiBjb250ZW50PSJhcnRpY2xlIj4KICAgIDxtZXRhIHByb3BlcnR5PSJhcnRpY2xlOnB1Ymxpc2hlZF90aW1lIiBjb250ZW50PSIyMDI1LTEwLTIwVDAwOjAwOjAwKzAwOjAwIj4KICAgIDxtZXRhIHByb3BlcnR5PSJhcnRpY2xlOm1vZGlmaWVkX3RpbWUiIGNvbnRlbnQ9IjIwMjUtMTAtMjBUMDA6MDA6MDArMDA6MDAiPgoKICA8bWV0YSBuYW1lPSJ0d2l0dGVyOmNhcmQiIGNvbnRlbnQ9InN1bW1hcnkiPgogIDxtZXRhIG5hbWU9InR3aXR0ZXI6dGl0bGUiIGNvbnRlbnQ9IkFib3V0IE1lIj4KICA8bWV0YSBuYW1lPSJ0d2l0dGVyOmRlc2NyaXB0aW9uIiBjb250ZW50PSJNeSBuYW1lIGlzIEdhaSBDaG9uZ3lhbmcuIEkgd2FzIGJvcm4gaW4gMTk4NCBpbiBaaGVuZ3pob3UsIEhlbmFuLCBDaGluYS4gSSBhbSBhIHByb2dyYW1tZXIuCkkgc3RhcnRlZCB3b3JraW5nIGF0IDE4LiBJbiBteSB0d2VudGllcyBJIGNhbWUgYWNyb3NzIHRoZSBwYXRoIG9mIHRoZSBwcmFjdGljZSwgYW5kIGZvciBtb3JlIHRoYW4gdGVuIHllYXJzIEkgcHJhY3RpY2VkIHdoaWxlIHdvcmtpbmcuIEluIHRoZSBzdW1tZXIgYW5kIGF1dHVtbiBvZiAyMDIwIEkgYXR0YWluZWQgdGhlIERhby4KSW4gMjAyMyBJIHdyb3RlIHRoZSBDaG9uZyBZYW5nIEppbmcuIFRoZSBmdWxsIHRleHQgaXMgb24gdGhlIGhvbWUgcGFnZS4gQW4gb2ZmbGluZSBXb3JkIHZlcnNpb24gaXMgYXZhaWxhYmxlIGZvciBkb3dubG9hZC4iPgoKCjxzY3JpcHQgdHlwZT0iYXBwbGljYXRpb24vbGQranNvbiI+CnsKICAiQGNvbnRleHQiOiAiaHR0cHM6Ly9zY2hlbWEub3JnIiwKICAiQHR5cGUiOiAiQnJlYWRjcnVtYkxpc3QiLAogICJpdGVtTGlzdEVsZW1lbnQiOiBbCiAgICB7CiAgICAgICJAdHlwZSI6ICJMaXN0SXRlbSIsCiAgICAgICJwb3NpdGlvbiI6ICAxICwKICAgICAgIm5hbWUiOiAiQWJvdXQgTWUiLAogICAgICAiaXRlbSI6ICJodHRwczovL3d3dy5jaG9uZ3lhbmdqaW5nLmNvbS9hYm91dC1tZS8iCiAgICB9CiAgXQp9Cjwvc2NyaXB0Pgo8c2NyaXB0IHR5cGU9ImFwcGxpY2F0aW9uL2xkK2pzb24iPgp7CiAgIkBjb250ZXh0IjogImh0dHBzOi8vc2NoZW1hLm9yZyIsCiAgIkB0eXBlIjogIkJsb2dQb3N0aW5nIiwKICAiaGVhZGxpbmUiOiAiQWJvdXQgTWUiLAogICJuYW1lIjogIkFib3V0IE1lIiwKICAiZGVzY3JpcHRpb24iOiAiTXkgbmFtZSBpcyBHYWkgQ2hvbmd5YW5nLiBJIHdhcyBib3JuIGluIDE5ODQgaW4gWmhlbmd6aG91LCBIZW5hbiwgQ2hpbmEuIEkgYW0gYSBwcm9ncmFtbWVyLlxuSSBzdGFydGVkIHdvcmtpbmcgYXQgMTguIEluIG15IHR3ZW50aWVzIEkgY2FtZSBhY3Jvc3MgdGhlIHBhdGggb2YgdGhlIHByYWN0aWNlLCBhbmQgZm9yIG1vcmUgdGhhbiB0ZW4geWVhcnMgSSBwcmFjdGljZWQgd2hpbGUgd29ya2luZy4gSW4gdGhlIHN1bW1lciBhbmQgYXV0dW1uIG9mIDIwMjAgSSBhdHRhaW5lZCB0aGUgRGFvLlxuSW4gMjAyMyBJIHdyb3RlIHRoZSBDaG9uZyBZYW5nIEppbmcuIFRoZSBmdWxsIHRleHQgaXMgb24gdGhlIGhvbWUgcGFnZS4gQW4gb2ZmbGluZSBXb3JkIHZlcnNpb24gaXMgYXZhaWxhYmxlIGZvciBkb3dubG9hZC5cbiIsCiAgImtleXdvcmRzIjogWwogICAgCiAgXSwKICAiYXJ0aWNsZUJvZHkiOiAiTXkgbmFtZSBpcyBHYWkgQ2hvbmd5YW5nLiBJIHdhcyBib3JuIGluIDE5ODQgaW4gWmhlbmd6aG91LCBIZW5hbiwgQ2hpbmEuIEkgYW0gYSBwcm9ncmFtbWVyLlxuSSBzdGFydGVkIHdvcmtpbmcgYXQgMTguIEluIG15IHR3ZW50aWVzIEkgY2FtZSBhY3Jvc3MgdGhlIHBhdGggb2YgdGhlIHByYWN0aWNlLCBhbmQgZm9yIG1vcmUgdGhhbiB0ZW4geWVhcnMgSSBwcmFjdGljZWQgd2hpbGUgd29ya2luZy4gSW4gdGhlIHN1bW1lciBhbmQgYXV0dW1uIG9mIDIwMjAgSSBhdHRhaW5lZCB0aGUgRGFvLlxuSW4gMjAyMyBJIHdyb3RlIHRoZSBDaG9uZyBZYW5nIEppbmcuIFRoZSBmdWxsIHRleHQgaXMgb24gdGhlIGhvbWUgcGFnZS4gQW4gb2ZmbGluZSBXb3JkIHZlcnNpb24gaXMgYXZhaWxhYmxlIGZvciBkb3dubG9hZC5cbiIsCiAgIndvcmRDb3VudCIgOiAiNzkiLAogICJpbkxhbmd1YWdlIjogImVuIiwKICAiZGF0ZVB1Ymxpc2hlZCI6ICIyMDI1LTEwLTIwVDAwOjAwOjAwWiIsCiAgImRhdGVNb2RpZmllZCI6ICIyMDI1LTEwLTIwVDAwOjAwOjAwWiIsCiAgIm1haW5FbnRpdHlPZlBhZ2UiOiB7CiAgICAiQHR5cGUiOiAiV2ViUGFnZSIsCiAgICAiQGlkIjogImh0dHBzOi8vd3d3LmNob25neWFuZ2ppbmcuY29tL2Fib3V0LW1lLyIKICB9LAogICJwdWJsaXNoZXIiOiB7CiAgICAiQHR5cGUiOiAiT3JnYW5pemF0aW9uIiwKICAgICJuYW1lIjogIkNob25nIFlhbmcgSmluZyIsCiAgICAibG9nbyI6IHsKICAgICAgIkB0eXBlIjogIkltYWdlT2JqZWN0IiwKICAgICAgInVybCI6ICJodHRwczovL3d3dy5jaG9uZ3lhbmdqaW5nLmNvbS9mYXZpY29uLmljbyIKICAgIH0KICB9Cn0KPC9zY3JpcHQ+CjwvaGVhZD4KPGJvZHkgaWQ9InRvcCI+CiAgICA8aGVhZGVyIGNsYXNzPSJoZWFkZXIiPgogICAgPG5hdiBjbGFzcz0iaGVhZGVyLW5hdiI+CiAgICAgICAgPGRpdiBjbGFzcz0ibG9nbyI+CiAgICAgICAgICAgIDxhIGhyZWY9Ii4uLyIgYWNjZXNza2V5PSJoIiB0aXRsZT0iQ2hvbmcgWWFuZyBKaW5nIChBbHQgKyBIKSI+Q2hvbmcgWWFuZyBKaW5nPC9hPgogICAgICAgICAgICA8ZGl2IGNsYXNzPSJsb2dvLXN3aXRjaGVzIj4KICAgICAgICAgICAgICAgIDxidXR0b24gaWQ9InRoZW1lLXRvZ2dsZSIgY2xhc3M9InRoZW1lLXRvZ2dsZSIgYWNjZXNza2V5PSJ0IiB0aXRsZT0iKEFsdCArIFQpIiBhcmlhLWxhYmVsPSJUb2dnbGUgdGhlbWUiPgogICAgICAgICAgICAgICAgICAgIDxzdmcgY2xhc3M9Im1vb24iIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgd2lkdGg9IjE3IiBoZWlnaHQ9IjE3IiB2aWV3Qm94PSIwIDAgMjQgMjQiCiAgICAgICAgICAgICAgICAgICAgICAgIGZpbGw9Im5vbmUiIHN0cm9rZT0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIKICAgICAgICAgICAgICAgICAgICAgICAgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+CiAgICAgICAgICAgICAgICAgICAgICAgIDxwYXRoIGQ9Ik0yMSAxMi43OUE5IDkgMCAxIDEgMTEuMjEgMyA3IDcgMCAwIDAgMjEgMTIuNzl6Ij48L3BhdGg+CiAgICAgICAgICAgICAgICAgICAgPC9zdmc+CiAgICAgICAgICAgICAgICAgICAgPHN2ZyBjbGFzcz0ic3VuIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNyIgaGVpZ2h0PSIxNyIgdmlld0JveD0iMCAwIDI0IDI0IgogICAgICAgICAgICAgICAgICAgICAgICBmaWxsPSJub25lIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiCiAgICAgICAgICAgICAgICAgICAgICAgIHN0cm9rZS1saW5lam9pbj0icm91bmQiPgogICAgICAgICAgICAgICAgICAgICAgICA8Y2lyY2xlIGN4PSIxMiIgY3k9IjEyIiByPSI1Ij48L2NpcmNsZT4KICAgICAgICAgICAgICAgICAgICAgICAgPGxpbmUgeDE9IjEyIiB5MT0iMSIgeDI9IjEyIiB5Mj0iMyI+PC9saW5lPgogICAgICAgICAgICAgICAgICAgICAgICA8bGluZSB4MT0iMTIiIHkxPSIyMSIgeDI9IjEyIiB5Mj0iMjMiPjwvbGluZT4KICAgICAgICAgICAgICAgICAgICAgICAgPGxpbmUgeDE9IjQuMjIiIHkxPSI0LjIyIiB4Mj0iNS42NCIgeTI9IjUuNjQiPjwvbGluZT4KICAgICAgICAgICAgICAgICAgICAgICAgPGxpbmUgeDE9IjE4LjM2IiB5MT0iMTguMzYiIHgyPSIxOS43OCIgeTI9IjE5Ljc4Ij48L2xpbmU+CiAgICAgICAgICAgICAgICAgICAgICAgIDxsaW5lIHgxPSIxIiB5MT0iMTIiIHgyPSIzIiB5Mj0iMTIiPjwvbGluZT4KICAgICAgICAgICAgICAgICAgICAgICAgPGxpbmUgeDE9IjIxIiB5MT0iMTIiIHgyPSIyMyIgeTI9IjEyIj48L2xpbmU+CiAgICAgICAgICAgICAgICAgICAgICAgIDxsaW5lIHgxPSI0LjIyIiB5MT0iMTkuNzgiIHgyPSI1LjY0IiB5Mj0iMTguMzYiPjwvbGluZT4KICAgICAgICAgICAgICAgICAgICAgICAgPGxpbmUgeDE9IjE4LjM2IiB5MT0iNS42NCIgeDI9IjE5Ljc4IiB5Mj0iNC4yMiI+PC9saW5lPgogICAgICAgICAgICAgICAgICAgIDwvc3ZnPgogICAgICAgICAgICAgICAgPC9idXR0b24+CiAgICAgICAgICAgIDwvZGl2PgogICAgICAgIDwvZGl2PgogICAgICAgIDx1bCBpZD0ibWVudSIgY2xhc3M9Im1lbnUiPgogICAgICAgICAgICA8bGk+CiAgICAgICAgICAgICAgICA8YSBocmVmPSIuLi8iIHRpdGxlPSJIb21lIj4KICAgICAgICAgICAgICAgICAgICA8c3Bhbj5Ib21lPC9zcGFuPgogICAgICAgICAgICAgICAgPC9hPgogICAgICAgICAgICA8L2xpPgogICAgICAgICAgICA8bGk+CiAgICAgICAgICAgICAgICA8YSBocmVmPSIuLi9leHBlcmllbmNlLyIgdGl0bGU9IkV4cGVyaWVuY2UiPgogICAgICAgICAgICAgICAgICAgIDxzcGFuPkV4cGVyaWVuY2U8L3NwYW4+CiAgICAgICAgICAgICAgICA8L2E+CiAgICAgICAgICAgIDwvbGk+CiAgICAgICAgICAgIDxsaT4KICAgICAgICAgICAgICAgIDxhIGhyZWY9Ii4uL2Fib3V0LW1lLyIgdGl0bGU9IkFib3V0Ij4KICAgICAgICAgICAgICAgICAgICA8c3BhbiBjbGFzcz0iYWN0aXZlIj5BYm91dDwvc3Bhbj4KICAgICAgICAgICAgICAgIDwvYT4KICAgICAgICAgICAgPC9saT4KICAgICAgICAgICAgPGxpPgogICAgICAgICAgICAgICAgPGEgaHJlZj0iLi4vY29udGFjdC8iIHRpdGxlPSJDb250YWN0Ij4KICAgICAgICAgICAgICAgICAgICA8c3Bhbj5Db250YWN0PC9zcGFuPgogICAgICAgICAgICAgICAgPC9hPgogICAgICAgICAgICA8L2xpPgogICAgICAgICAgICA8bGk+CiAgICAgICAgICAgICAgICA8YSBocmVmPSIuLi9zZWFyY2gvIiB0aXRsZT0iU2VhcmNoIChBbHQgJiM0MzsgLykiIGFjY2Vzc2tleT0vPgogICAgICAgICAgICAgICAgICAgIDxzcGFuPlNlYXJjaDwvc3Bhbj4KICAgICAgICAgICAgICAgIDwvYT4KICAgICAgICAgICAgPC9saT4KICAgICAgICA8L3VsPgogICAgPC9uYXY+CjwvaGVhZGVyPgo8bWFpbiBjbGFzcz0ibWFpbiI+Cgo8YXJ0aWNsZSBjbGFzcz0icG9zdC1zaW5nbGUiPgogIDxoZWFkZXIgY2xhc3M9InBvc3QtaGVhZGVyIj4KICAgIDxuYXYgY2xhc3M9ImJyZWFkY3J1bWJzIiByb2xlPSJuYXZpZ2F0aW9uIiBhcmlhLWxhYmVsPSJCcmVhZGNydW1iIj4KICAgICAgICAgICAgPGEgaHJlZj0iLi4vIj5Ib21lPC9hPgogICAgPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJjdXJyZW50Q29sb3IiIHN0cm9rZS13aWR0aD0iMiIKICAgICAgICBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIGNsYXNzPSJmZWF0aGVyIGZlYXRoZXItY2hldnJvbi1yaWdodCI+CiAgICAgICAgPHBvbHlsaW5lIHBvaW50cz0iOSAxOCAxNSAxMiA5IDYiPjwvcG9seWxpbmU+CiAgICA8L3N2Zz4KPC9uYXY+CiAgICA8aDEgY2xhc3M9InBvc3QtdGl0bGUgZW50cnktaGludC1wYXJlbnQiPgogICAgICBBYm91dCBNZQogICAgPC9oMT4KICAgIDxkaXYgY2xhc3M9InBvc3QtbWV0YSI+Cgo8c3BhbiB0aXRsZT0nMjAyNS0xMC0yMFQwMDowMDowMCswMDowMCc+T2N0b2JlciAyMCwgMjAyNTwvc3Bhbj4mbmJzcDvCtyZuYnNwOzxzcGFuPjEgbWluPC9zcGFuPiZuYnNwO8K3Jm5ic3A7PHNwYW4+Nzkgd29yZHM8L3NwYW4+Cgo8L2Rpdj4KICA8L2hlYWRlcj4gCgogIDxkaXYgY2xhc3M9InBvc3QtY29udGVudCBtZC1jb250ZW50Ij48cD5NeSBuYW1lIGlzIEdhaSBDaG9uZ3lhbmcuIEkgd2FzIGJvcm4gaW4gMTk4NCBpbiBaaGVuZ3pob3UsIEhlbmFuLCBDaGluYS4gSSBhbSBhIHByb2dyYW1tZXIuPC9wPgo8cD5JIHN0YXJ0ZWQgd29ya2luZyBhdCAxOC4gSW4gbXkgdHdlbnRpZXMgSSBjYW1lIGFjcm9zcyB0aGUgcGF0aCBvZiB0aGUgcHJhY3RpY2UsIGFuZCBmb3IgbW9yZSB0aGFuIHRlbiB5ZWFycyBJIHByYWN0aWNlZCB3aGlsZSB3b3JraW5nLiBJbiB0aGUgc3VtbWVyIGFuZCBhdXR1bW4gb2YgMjAyMCBJIGF0dGFpbmVkIHRoZSBEYW8uPC9wPgo8cD5JbiAyMDIzIEkgd3JvdGUgdGhlIENob25nIFlhbmcgSmluZy4gVGhlIGZ1bGwgdGV4dCBpcyBvbiA8YSBocmVmPSIuLi8iPnRoZSBob21lIHBhZ2U8L2E+LiBBbiBvZmZsaW5lIFdvcmQgdmVyc2lvbiBpcyA8YSBocmVmPSIuLi9kb3dubG9hZC1jaG9uZy15YW5nLWppbmcvIj5hdmFpbGFibGUgZm9yIGRvd25sb2FkPC9hPi48L3A+CgoKICA8L2Rpdj4KCiAgPGZvb3RlciBjbGFzcz0icG9zdC1mb290ZXIiPgogICAgPHVsIGNsYXNzPSJwb3N0LXRhZ3MiPgogICAgPC91bD4KICA8L2Zvb3Rlcj4KPC9hcnRpY2xlPgogICAgPC9tYWluPgogICAgCjxmb290ZXIgY2xhc3M9ImZvb3RlciI+CiAgICAgICAgPHNwYW4+Q2hvbmcgWWFuZyBKaW5nPC9zcGFuPiDCtyAKCiAgICAKICAgIAogICAgPHNwYW4+CiAgICAgICAgUG93ZXJlZCBieQogICAgICAgIDxhIGhyZWY9Imh0dHBzOi8vZ29odWdvLmlvLz91dG1fc291cmNlPXBhcGVybW9kIiByZWw9Im5vb3BlbmVyIiB0YXJnZXQ9Il9ibGFuayI+SHVnbzwvYT4gJgogICAgICAgIDxhIGhyZWY9Imh0dHBzOi8vZ2l0aHViLmNvbS9hZGl0eWF0ZWxhbmdlL2h1Z28tUGFwZXJNb2QvIiByZWw9Im5vb3BlbmVyIiB0YXJnZXQ9Il9ibGFuayI+UGFwZXJNb2Q8L2E+CiAgICA8L3NwYW4+CjwvZm9vdGVyPgo8YSBocmVmPSIjdG9wIiBpZD0idG9wLWxpbmsiIGNsYXNzPSJ0b3AtbGluayBoaWRkZW4iIGFyaWEtbGFiZWw9ImdvIHRvIHRvcCIgdGl0bGU9IkdvIHRvIFRvcCAoQWx0ICsgRykiIGFjY2Vzc2tleT0iZyI+CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIyIgogICAgICAgIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgY2xhc3M9ImZlYXRoZXIgZmVhdGhlci1jaGV2cm9ucy11cCI+CiAgICAgICAgPHBvbHlsaW5lIHBvaW50cz0iMTcgMTEgMTIgNiA3IDExIj48L3BvbHlsaW5lPgogICAgICAgIDxwb2x5bGluZSBwb2ludHM9IjE3IDE4IDEyIDEzIDcgMTgiPjwvcG9seWxpbmU+CiAgICA8L3N2Zz4KPC9hPgoKPHNjcmlwdD4KICAgIGxldCBtZW51ID0gZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoJ21lbnUnKTsKICAgIGlmIChtZW51KSB7CiAgICAgICAgCiAgICAgICAgY29uc3Qgc2Nyb2xsUG9zaXRpb24gPSBsb2NhbFN0b3JhZ2UuZ2V0SXRlbSgibWVudS1zY3JvbGwtcG9zaXRpb24iKTsKICAgICAgICBpZiAoc2Nyb2xsUG9zaXRpb24pIHsKICAgICAgICAgICAgbWVudS5zY3JvbGxMZWZ0ID0gcGFyc2VJbnQoc2Nyb2xsUG9zaXRpb24sIDEwKTsKICAgICAgICB9CiAgICAgICAgCiAgICAgICAgCiAgICAgICAgbGV0IG1lbnVTY3JvbGxUaW1lb3V0OwogICAgICAgIG1lbnUuYWRkRXZlbnRMaXN0ZW5lcigic2Nyb2xsIiwgZnVuY3Rpb24gKCkgewogICAgICAgICAgICBjbGVhclRpbWVvdXQobWVudVNjcm9sbFRpbWVvdXQpOwogICAgICAgICAgICBtZW51U2Nyb2xsVGltZW91dCA9IHNldFRpbWVvdXQoZnVuY3Rpb24gKCkgewogICAgICAgICAgICAgICAgbG9jYWxTdG9yYWdlLnNldEl0ZW0oIm1lbnUtc2Nyb2xsLXBvc2l0aW9uIiwgbWVudS5zY3JvbGxMZWZ0KTsKICAgICAgICAgICAgfSwgMTUwKTsKICAgICAgICB9LCB7IHBhc3NpdmU6IHRydWUgfSk7CiAgICB9CgogICAgZG9jdW1lbnQucXVlcnlTZWxlY3RvckFsbCgnYVtocmVmXj0iIyJdJykuZm9yRWFjaChhbmNob3IgPT4gewogICAgICAgIGFuY2hvci5hZGRFdmVudExpc3RlbmVyKCJjbGljayIsIGZ1bmN0aW9uIChlKSB7CiAgICAgICAgICAgIGUucHJldmVudERlZmF1bHQoKTsKICAgICAgICAgICAgdmFyIGlkID0gdGhpcy5nZXRBdHRyaWJ1dGUoImhyZWYiKS5zdWJzdHIoMSk7CiAgICAgICAgICAgIGNvbnN0IHRhcmdldCA9IGRvY3VtZW50LnF1ZXJ5U2VsZWN0b3IoYFtpZD0nJHtkZWNvZGVVUklDb21wb25lbnQoaWQpfSddYCk7CiAgICAgICAgICAgIGlmICghd2luZG93Lm1hdGNoTWVkaWEoJyhwcmVmZXJzLXJlZHVjZWQtbW90aW9uOiByZWR1Y2UpJykubWF0Y2hlcykgewogICAgICAgICAgICAgICAgdGFyZ2V0LnNjcm9sbEludG9WaWV3KHsKICAgICAgICAgICAgICAgICAgICBiZWhhdmlvcjogInNtb290aCIKICAgICAgICAgICAgICAgIH0pOwogICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgdGFyZ2V0LnNjcm9sbEludG9WaWV3KCk7CiAgICAgICAgICAgIH0KICAgICAgICAgICAgCiAgICAgICAgICAgIAogICAgICAgICAgICBpZiAodGFyZ2V0LnRhYkluZGV4IDwgMCAmJiAhdGFyZ2V0Lmhhc0F0dHJpYnV0ZSgidGFiaW5kZXgiKSkgewogICAgICAgICAgICAgICAgdGFyZ2V0LnNldEF0dHJpYnV0ZSgidGFiaW5kZXgiLCAiLTEiKTsKICAgICAgICAgICAgfQogICAgICAgICAgICB0YXJnZXQuZm9jdXMoeyBwcmV2ZW50U2Nyb2xsOiB0cnVlIH0pOwogICAgICAgICAgICBpZiAoaWQgPT09ICJ0b3AiKSB7CiAgICAgICAgICAgICAgICBoaXN0b3J5LnJlcGxhY2VTdGF0ZShudWxsLCBudWxsLCAiICIpOwogICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgaGlzdG9yeS5wdXNoU3RhdGUobnVsbCwgbnVsbCwgYCMke2lkfWApOwogICAgICAgICAgICB9CiAgICAgICAgfSk7CiAgICB9KTsKCjwvc2NyaXB0Pgo8c2NyaXB0PgogICAgdmFyIHRvcGxpbmsgPSBkb2N1bWVudC5nZXRFbGVtZW50QnlJZCgidG9wLWxpbmsiKTsKICAgIHZhciBzY3JvbGxUaWNraW5nID0gZmFsc2U7CiAgICAKICAgIHdpbmRvdy5hZGRFdmVudExpc3RlbmVyKCJzY3JvbGwiLCBmdW5jdGlvbiAoKSB7CiAgICAgICAgaWYgKHNjcm9sbFRpY2tpbmcpIHsKICAgICAgICAgICAgcmV0dXJuOwogICAgICAgIH0KICAgICAgICBzY3JvbGxUaWNraW5nID0gdHJ1ZTsKICAgICAgICByZXF1ZXN0QW5pbWF0aW9uRnJhbWUoZnVuY3Rpb24gKCkgewogICAgICAgICAgICBjb25zdCBzY3JvbGxUaHJlc2hvbGQgPSB3aW5kb3cuaW5uZXJIZWlnaHQ7CiAgICAgICAgICAgIGNvbnN0IHNob3duID0gZG9jdW1lbnQuYm9keS5zY3JvbGxUb3AgPiBzY3JvbGxUaHJlc2hvbGQgfHwgZG9jdW1lbnQuZG9jdW1lbnRFbGVtZW50LnNjcm9sbFRvcCA+IHNjcm9sbFRocmVzaG9sZDsKICAgICAgICAgICAgdG9wbGluay5jbGFzc0xpc3QudG9nZ2xlKCJoaWRkZW4iLCAhc2hvd24pOwogICAgICAgICAgICBzY3JvbGxUaWNraW5nID0gZmFsc2U7CiAgICAgICAgfSk7CiAgICB9LCB7IHBhc3NpdmU6IHRydWUgfSk7Cgo8L3NjcmlwdD4KPHNjcmlwdD4KICAgIGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCJ0aGVtZS10b2dnbGUiKS5hZGRFdmVudExpc3RlbmVyKCJjbGljayIsICgpID0+IHsKICAgICAgICBjb25zdCBodG1sID0gZG9jdW1lbnQucXVlcnlTZWxlY3RvcigiaHRtbCIpOwogICAgICAgIGlmIChodG1sLmRhdGFzZXQudGhlbWUgPT09ICJkYXJrIikgewogICAgICAgICAgICBodG1sLmRhdGFzZXQudGhlbWUgPSAnbGlnaHQnOwogICAgICAgICAgICBsb2NhbFN0b3JhZ2Uuc2V0SXRlbSgicHJlZi10aGVtZSIsICdsaWdodCcpOwogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIGh0bWwuZGF0YXNldC50aGVtZSA9ICdkYXJrJzsKICAgICAgICAgICAgbG9jYWxTdG9yYWdlLnNldEl0ZW0oInByZWYtdGhlbWUiLCAnZGFyaycpOwogICAgICAgIH0KICAgIH0pCgo8L3NjcmlwdD4KPC9ib2R5PgoKPC9odG1sPgo=
+<!DOCTYPE html>
+<html lang="en" dir="auto" data-theme="auto">
+
+<head><meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<meta name="robots" content="index, follow">
+<title>About Me | Chong Yang Jing</title>
+<meta name="keywords" content="">
+<meta name="description" content="My name is Gai Chongyang. I was born in 1984 in Zhengzhou, Henan, China. I am a programmer.
+I started working at 18. In my twenties I came across the path of the practice, and for more than ten years I practiced while working. In the summer and autumn of 2020 I attained the Dao.
+In 2023 I wrote the Chong Yang Jing. The full text is on the home page. An offline Word version is available for download.">
+<meta name="author" content="">
+<link rel="canonical" href="https://www.chongyangjing.com/about-me/">
+<link crossorigin="anonymous" href="../assets/css/stylesheet.95ae6e9689bd0037456375629f411acbf8ed76e0e9a7599900ad281f9526dee6.css" integrity="sha256-la5ulom9ADdFY3Vin0Eay/jtduDpp1mZAK0oH5Um3uY=" rel="preload stylesheet" as="style">
+<link rel="icon" href="https://www.chongyangjing.com/favicon.ico">
+<link rel="icon" type="image/png" sizes="16x16" href="https://www.chongyangjing.com/favicon-16x16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="https://www.chongyangjing.com/favicon-32x32.png">
+<link rel="apple-touch-icon" href="https://www.chongyangjing.com/apple-touch-icon.png">
+<link rel="mask-icon" href="https://www.chongyangjing.com/safari-pinned-tab.svg">
+<meta name="theme-color" content="#2e2e33">
+<meta name="msapplication-TileColor" content="#2e2e33">
+<link rel="alternate" hreflang="en" href="https://www.chongyangjing.com/about-me/">
+<noscript>
+    <style>
+        #theme-toggle,
+        .top-link {
+            display: none;
+        }
+
+    </style>
+    <style>
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --theme: rgb(29, 30, 32);
+                --entry: rgb(46, 46, 51);
+                --primary: rgb(218, 218, 219);
+                --secondary: rgb(155, 156, 157);
+                --tertiary: rgb(65, 66, 68);
+                --content: rgb(196, 196, 197);
+                --code-block-bg: rgb(46, 46, 51);
+                --code-bg: rgb(55, 56, 62);
+                --border: rgb(51, 51, 51);
+                color-scheme: dark;
+            }
+
+            .list {
+                background: var(--theme);
+            }
+
+            .toc {
+                background: var(--entry);
+            }
+        }
+
+    </style>
+</noscript>
+<script>
+    if (localStorage.getItem("pref-theme") === "dark") {
+        document.querySelector("html").dataset.theme = 'dark';
+    } else if (localStorage.getItem("pref-theme") === "light") {
+       document.querySelector("html").dataset.theme = 'light';
+    } else if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
+        document.querySelector("html").dataset.theme = 'dark';
+    } else {
+        document.querySelector("html").dataset.theme = 'light';
+    }
+
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-W6J5EQTJPF"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-W6J5EQTJPF');
+</script>
+<meta property="og:url" content="https://www.chongyangjing.com/about-me/">
+  <meta property="og:site_name" content="Chong Yang Jing">
+  <meta property="og:title" content="About Me">
+  <meta property="og:description" content="My name is Gai Chongyang. I was born in 1984 in Zhengzhou, Henan, China. I am a programmer.
+I started working at 18. In my twenties I came across the path of the practice, and for more than ten years I practiced while working. In the summer and autumn of 2020 I attained the Dao.
+In 2023 I wrote the Chong Yang Jing. The full text is on the home page. An offline Word version is available for download.">
+  <meta property="og:locale" content="en">
+  <meta property="og:type" content="article">
+    <meta property="article:published_time" content="2025-10-20T00:00:00+00:00">
+    <meta property="article:modified_time" content="2025-10-20T00:00:00+00:00">
+
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="About Me">
+  <meta name="twitter:description" content="My name is Gai Chongyang. I was born in 1984 in Zhengzhou, Henan, China. I am a programmer.
+I started working at 18. In my twenties I came across the path of the practice, and for more than ten years I practiced while working. In the summer and autumn of 2020 I attained the Dao.
+In 2023 I wrote the Chong Yang Jing. The full text is on the home page. An offline Word version is available for download.">
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position":  1 ,
+      "name": "About Me",
+      "item": "https://www.chongyangjing.com/about-me/"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "About Me",
+  "name": "About Me",
+  "description": "My name is Gai Chongyang. I was born in 1984 in Zhengzhou, Henan, China. I am a programmer.\nI started working at 18. In my twenties I came across the path of the practice, and for more than ten years I practiced while working. In the summer and autumn of 2020 I attained the Dao.\nIn 2023 I wrote the Chong Yang Jing. The full text is on the home page. An offline Word version is available for download.\n",
+  "keywords": [
+    
+  ],
+  "articleBody": "My name is Gai Chongyang. I was born in 1984 in Zhengzhou, Henan, China. I am a programmer.\nI started working at 18. In my twenties I came across the path of the practice, and for more than ten years I practiced while working. In the summer and autumn of 2020 I attained the Dao.\nIn 2023 I wrote the Chong Yang Jing. The full text is on the home page. An offline Word version is available for download.\n",
+  "wordCount" : "79",
+  "inLanguage": "en",
+  "datePublished": "2025-10-20T00:00:00Z",
+  "dateModified": "2025-10-20T00:00:00Z",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://www.chongyangjing.com/about-me/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Chong Yang Jing",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.chongyangjing.com/favicon.ico"
+    }
+  }
+}
+</script>
+</head>
+<body id="top">
+    <header class="header">
+    <nav class="header-nav">
+        <div class="logo">
+            <a href="../" accesskey="h" title="Chong Yang Jing (Alt + H)">Chong Yang Jing</a>
+            <div class="logo-switches">
+                <button id="theme-toggle" class="theme-toggle" accesskey="t" title="(Alt + T)" aria-label="Toggle theme">
+                    <svg class="moon" xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                    </svg>
+                    <svg class="sun" xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="5"></circle>
+                        <line x1="12" y1="1" x2="12" y2="3"></line>
+                        <line x1="12" y1="21" x2="12" y2="23"></line>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                        <line x1="1" y1="12" x2="3" y2="12"></line>
+                        <line x1="21" y1="12" x2="23" y2="12"></line>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                    </svg>
+                </button>
+            </div>
+        </div>
+        <ul id="menu" class="menu">
+            <li>
+                <a href="../" title="Home">
+                    <span>Home</span>
+                </a>
+            </li>
+            <li>
+                <a href="../experience/" title="Experience">
+                    <span>Experience</span>
+                </a>
+            </li>
+            <li>
+                <a href="../about-me/" title="About">
+                    <span class="active">About</span>
+                </a>
+            </li>
+            <li>
+                <a href="../contact/" title="Contact">
+                    <span>Contact</span>
+                </a>
+            </li>
+            <li>
+                <a href="../search/" title="Search (Alt &#43; /)" accesskey=/>
+                    <span>Search</span>
+                </a>
+            </li>
+        </ul>
+    </nav>
+</header>
+<main class="main">
+
+<article class="post-single">
+  <header class="post-header">
+    <nav class="breadcrumbs" role="navigation" aria-label="Breadcrumb">
+            <a href="../">Home</a>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+        stroke-linecap="round" stroke-linejoin="round" class="feather feather-chevron-right">
+        <polyline points="9 18 15 12 9 6"></polyline>
+    </svg>
+</nav>
+    <h1 class="post-title entry-hint-parent">
+      About Me
+    </h1>
+    <div class="post-meta">
+
+<span title='2025-10-20T00:00:00+00:00'>October 20, 2025</span>&nbsp;·&nbsp;<span>1 min</span>&nbsp;·&nbsp;<span>79 words</span>
+
+</div>
+  </header> 
+
+  <div class="post-content md-content"><p>My name is Gai Chongyang. I was born in 1984 in Zhengzhou, Henan, China. I am a programmer.</p>
+<p>I started working at 18. In my twenties I came across the path of the practice, and for more than ten years I practiced while working. In the summer and autumn of 2020 I attained the Dao.</p>
+<p>In 2023 I wrote the Chong Yang Jing. The full text is on <a href="../">the home page</a>. An offline Word version is <a href="../download-chong-yang-jing/">available for download</a>.</p>
+
+
+  </div>
+
+  <footer class="post-footer">
+    <ul class="post-tags">
+    </ul>
+  </footer>
+</article>
+    </main>
+    
+<footer class="footer">
+        <span>Chong Yang Jing</span> · 
+
+    
+    
+    <span>
+        Powered by
+        <a href="https://gohugo.io/?utm_source=papermod" rel="noopener" target="_blank">Hugo</a> &
+        <a href="https://github.com/adityatelange/hugo-PaperMod/" rel="noopener" target="_blank">PaperMod</a>
+    </span>
+</footer>
+<a href="#top" id="top-link" class="top-link hidden" aria-label="go to top" title="Go to Top (Alt + G)" accesskey="g">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+        stroke-linecap="round" stroke-linejoin="round" class="feather feather-chevrons-up">
+        <polyline points="17 11 12 6 7 11"></polyline>
+        <polyline points="17 18 12 13 7 18"></polyline>
+    </svg>
+</a>
+
+<script>
+    let menu = document.getElementById('menu');
+    if (menu) {
+        
+        const scrollPosition = localStorage.getItem("menu-scroll-position");
+        if (scrollPosition) {
+            menu.scrollLeft = parseInt(scrollPosition, 10);
+        }
+        
+        
+        let menuScrollTimeout;
+        menu.addEventListener("scroll", function () {
+            clearTimeout(menuScrollTimeout);
+            menuScrollTimeout = setTimeout(function () {
+                localStorage.setItem("menu-scroll-position", menu.scrollLeft);
+            }, 150);
+        }, { passive: true });
+    }
+
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener("click", function (e) {
+            e.preventDefault();
+            var id = this.getAttribute("href").substr(1);
+            const target = document.querySelector(`[id='${decodeURIComponent(id)}']`);
+            if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+                target.scrollIntoView({
+                    behavior: "smooth"
+                });
+            } else {
+                target.scrollIntoView();
+            }
+            
+            
+            if (target.tabIndex < 0 && !target.hasAttribute("tabindex")) {
+                target.setAttribute("tabindex", "-1");
+            }
+            target.focus({ preventScroll: true });
+            if (id === "top") {
+                history.replaceState(null, null, " ");
+            } else {
+                history.pushState(null, null, `#${id}`);
+            }
+        });
+    });
+
+</script>
+<script>
+    var toplink = document.getElementById("top-link");
+    var scrollTicking = false;
+    
+    window.addEventListener("scroll", function () {
+        if (scrollTicking) {
+            return;
+        }
+        scrollTicking = true;
+        requestAnimationFrame(function () {
+            const scrollThreshold = window.innerHeight;
+            const shown = document.body.scrollTop > scrollThreshold || document.documentElement.scrollTop > scrollThreshold;
+            toplink.classList.toggle("hidden", !shown);
+            scrollTicking = false;
+        });
+    }, { passive: true });
+
+</script>
+<script>
+    document.getElementById("theme-toggle").addEventListener("click", () => {
+        const html = document.querySelector("html");
+        if (html.dataset.theme === "dark") {
+            html.dataset.theme = 'light';
+            localStorage.setItem("pref-theme", 'light');
+        } else {
+            html.dataset.theme = 'dark';
+            localStorage.setItem("pref-theme", 'dark');
+        }
+    })
+
+</script>
+</body>
+
+</html>

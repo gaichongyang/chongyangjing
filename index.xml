@@ -1,1 +1,138 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiIHN0YW5kYWxvbmU9InllcyI/Pgo8cnNzIHZlcnNpb249IjIuMCIgeG1sbnM6YXRvbT0iaHR0cDovL3d3dy53My5vcmcvMjAwNS9BdG9tIiB4bWxuczpjb250ZW50PSJodHRwOi8vcHVybC5vcmcvcnNzLzEuMC9tb2R1bGVzL2NvbnRlbnQvIj4KICA8Y2hhbm5lbD4KICAgIDx0aXRsZT5DaG9uZyBZYW5nIEppbmc8L3RpdGxlPgogICAgPGxpbms+aHR0cHM6Ly93d3cuY2hvbmd5YW5namluZy5jb20vPC9saW5rPgogICAgPGRlc2NyaXB0aW9uPlJlY2VudCBjb250ZW50IG9uIENob25nIFlhbmcgSmluZzwvZGVzY3JpcHRpb24+CiAgICA8Z2VuZXJhdG9yPkh1Z288L2dlbmVyYXRvcj4KICAgIDxsYW5ndWFnZT5lbjwvbGFuZ3VhZ2U+CiAgICA8Y29weXJpZ2h0PkNob25nIFlhbmcgSmluZzwvY29weXJpZ2h0PgogICAgPGxhc3RCdWlsZERhdGU+VGh1LCAwNCBEZWMgMjAyNSAwMDowMDowMCArMDAwMDwvbGFzdEJ1aWxkRGF0ZT4KICAgIDxhdG9tOmxpbmsgaHJlZj0iaHR0cHM6Ly93d3cuY2hvbmd5YW5namluZy5jb20vaW5kZXgueG1sIiByZWw9InNlbGYiIHR5cGU9ImFwcGxpY2F0aW9uL3Jzcyt4bWwiIC8+CiAgICA8aXRlbT4KICAgICAgPHRpdGxlPkV2ZXJ5dGhpbmcgSXMgQXJyYW5nZWQgYnkgRmF0ZTsgRXZlcnl0aGluZyBJcyBGYWtlPC90aXRsZT4KICAgICAgPGxpbms+aHR0cHM6Ly93d3cuY2hvbmd5YW5namluZy5jb20vMjAyNS8xMi8wNC9ldmVyeXRoaW5nLWlzLXByZWRlc3RpbmVkLWV2ZXJ5dGhpbmctaXMtZmFrZS88L2xpbms+CiAgICAgIDxwdWJEYXRlPlRodSwgMDQgRGVjIDIwMjUgMDA6MDA6MDAgKzAwMDA8L3B1YkRhdGU+CiAgICAgIDxndWlkPmh0dHBzOi8vd3d3LmNob25neWFuZ2ppbmcuY29tLzIwMjUvMTIvMDQvZXZlcnl0aGluZy1pcy1wcmVkZXN0aW5lZC1ldmVyeXRoaW5nLWlzLWZha2UvPC9ndWlkPgogICAgICA8ZGVzY3JpcHRpb24+UmVjb3JkZWQgb24gTWFyY2ggMTgsIDIwMjUuIEkgdGhvdWdodCBoZWxwaW5nIG90aGVycyBhdHRhaW4gdGhlIERhbyB3b3VsZCB0YWtlIG1lIGZ1cnRoZXI7IG5vdyBJIHNlZSBldmVyeXRoaW5nIGlzIGFycmFuZ2VkIGJ5IGZhdGUuPC9kZXNjcmlwdGlvbj4KICAgIDwvaXRlbT4KICAgIDxpdGVtPgogICAgICA8dGl0bGU+VGhlIFRydWUgU2VsZiBTdGF0ZSBFeHBsYWlucyBUaGlzIFdvcmxkLCB0aGUgVW5pdmVyc2UsIFNwYWNlLCBUaW1lLCBGYXRlLCBMaWZlIGFuZCBEZWF0aDwvdGl0bGU+CiAgICAgIDxsaW5rPmh0dHBzOi8vd3d3LmNob25neWFuZ2ppbmcuY29tLzIwMjUvMTEvMjcvZXhwbGFpbmluZy10aGUtd29ybGQtdGhlLXVuaXZlcnNlLXNwYWNlLXRpbWUtZmF0ZS1saWZlLWFuZC1kZWF0aC1mcm9tLXRoZS10cnVlLXNlbGYtc3RhdGUtYWZ0ZXItZW5saWdodGVubWVudC88L2xpbms+CiAgICAgIDxwdWJEYXRlPlRodSwgMjcgTm92IDIwMjUgMDA6MDA6MDAgKzAwMDA8L3B1YkRhdGU+CiAgICAgIDxndWlkPmh0dHBzOi8vd3d3LmNob25neWFuZ2ppbmcuY29tLzIwMjUvMTEvMjcvZXhwbGFpbmluZy10aGUtd29ybGQtdGhlLXVuaXZlcnNlLXNwYWNlLXRpbWUtZmF0ZS1saWZlLWFuZC1kZWF0aC1mcm9tLXRoZS10cnVlLXNlbGYtc3RhdGUtYWZ0ZXItZW5saWdodGVubWVudC88L2d1aWQ+CiAgICAgIDxkZXNjcmlwdGlvbj5UaGUgdHJ1ZSBzZWxmLCB0aGUgdHJ1ZSBzZWxmIHN0YXRlLCBhbmQgd2hhdCB0aGV5IHNheSBhYm91dCB0aGlzIHdvcmxkLCBvdGhlciB3b3JsZHMsIHNwYWNlLCB0aW1lLCBmYXRlLCBsaWZlIGFuZCBkZWF0aCwgYW5kIGV4dHJhdGVycmVzdHJpYWxzLjwvZGVzY3JpcHRpb24+CiAgICA8L2l0ZW0+CiAgICA8aXRlbT4KICAgICAgPHRpdGxlPldoeSBXZSBQcmFjdGljZSwgV2hhdCBDaGFuZ2VzIEFmdGVyIEF0dGFpbmluZyB0aGUgRGFvLCBhbmQgV2h5IFdlIEFyZSBBbGl2ZTwvdGl0bGU+CiAgICAgIDxsaW5rPmh0dHBzOi8vd3d3LmNob25neWFuZ2ppbmcuY29tLzIwMjUvMTEvMjAvdGhlLXB1cnBvc2Utb2Ytc3Bpcml0dWFsLXByYWN0aWNlLWNoYW5nZXMtYWZ0ZXItZW5saWdodGVubWVudC1hbmQtdGhlLW1lYW5pbmctb2YtZXhpc3RlbmNlLzwvbGluaz4KICAgICAgPHB1YkRhdGU+VGh1LCAyMCBOb3YgMjAyNSAwMDowMDowMCArMDAwMDwvcHViRGF0ZT4KICAgICAgPGd1aWQ+aHR0cHM6Ly93d3cuY2hvbmd5YW5namluZy5jb20vMjAyNS8xMS8yMC90aGUtcHVycG9zZS1vZi1zcGlyaXR1YWwtcHJhY3RpY2UtY2hhbmdlcy1hZnRlci1lbmxpZ2h0ZW5tZW50LWFuZC10aGUtbWVhbmluZy1vZi1leGlzdGVuY2UvPC9ndWlkPgogICAgICA8ZGVzY3JpcHRpb24+V2h5IHdlIHByYWN0aWNlLCB3aHkgd2UgYXJlIGFsaXZlLCBhbmQgaG93IGF0dGFpbmluZyB0aGUgRGFvIGZlZWxzIG5vdywgdHdvIHllYXJzIG9uLjwvZGVzY3JpcHRpb24+CiAgICA8L2l0ZW0+CiAgICA8aXRlbT4KICAgICAgPHRpdGxlPlNlZWluZyB0aGUgV29ybGQgQWZ0ZXIgQXR0YWluaW5nIHRoZSBEYW86IGEgSGlnaGVyLURpbWVuc2lvbmFsIFBlcnNwZWN0aXZlPC90aXRsZT4KICAgICAgPGxpbms+aHR0cHM6Ly93d3cuY2hvbmd5YW5namluZy5jb20vMjAyNS8xMS8xOC9zZWVpbmctdGhlLXdvcmxkLWFmdGVyLWVubGlnaHRlbm1lbnQtdmlld2luZy1yZWFsaXR5LWZyb20tYS1oaWdoZXItZGltZW5zaW9uYWwtcGVyc3BlY3RpdmUvPC9saW5rPgogICAgICA8cHViRGF0ZT5UdWUsIDE4IE5vdiAyMDI1IDAwOjAwOjAwICswMDAwPC9wdWJEYXRlPgogICAgICA8Z3VpZD5odHRwczovL3d3dy5jaG9uZ3lhbmdqaW5nLmNvbS8yMDI1LzExLzE4L3NlZWluZy10aGUtd29ybGQtYWZ0ZXItZW5saWdodGVubWVudC12aWV3aW5nLXJlYWxpdHktZnJvbS1hLWhpZ2hlci1kaW1lbnNpb25hbC1wZXJzcGVjdGl2ZS88L2d1aWQ+CiAgICAgIDxkZXNjcmlwdGlvbj5GaXJzdC1wZXJzb24gYW5kIHRoaXJkLXBlcnNvbiB2aWV3cyBhY3Jvc3MgdGhlIGJvZHkmYW1wOyMzOTtzIHdvcmxkLCBzdGlsbG5lc3MsIGRyZWFtcyBhbmQgb3V0LW9mLWJvZHkgc3RhdGVzOyBhdHRhaW5pbmcgdGhlIERhbyBpcyB0aGUgYmlydGggb2YgdGhlIHRoaXJkLXBlcnNvbiBwZXJzcGVjdGl2ZSBpbiB0aGUgbWF0ZXJpYWwgd29ybGQuPC9kZXNjcmlwdGlvbj4KICAgIDwvaXRlbT4KICAgIDxpdGVtPgogICAgICA8dGl0bGU+TmVhcmx5IFR3byBZZWFycyBBZnRlciBBdHRhaW5pbmcgdGhlIERhbzogYSBSZWNvcmQgb2YgTXkgUHJlc2VudCBTdGF0ZTwvdGl0bGU+CiAgICAgIDxsaW5rPmh0dHBzOi8vd3d3LmNob25neWFuZ2ppbmcuY29tLzIwMjUvMTEvMTMvbmVhcmx5LXR3by15ZWFycy1hZnRlci1lbmxpZ2h0ZW5tZW50LWEtcmVjb3JkLW9mLW15LWN1cnJlbnQtc3RhdGUvPC9saW5rPgogICAgICA8cHViRGF0ZT5UaHUsIDEzIE5vdiAyMDI1IDAwOjAwOjAwICswMDAwPC9wdWJEYXRlPgogICAgICA8Z3VpZD5odHRwczovL3d3dy5jaG9uZ3lhbmdqaW5nLmNvbS8yMDI1LzExLzEzL25lYXJseS10d28teWVhcnMtYWZ0ZXItZW5saWdodGVubWVudC1hLXJlY29yZC1vZi1teS1jdXJyZW50LXN0YXRlLzwvZ3VpZD4KICAgICAgPGRlc2NyaXB0aW9uPk5lYXJseSB0d28geWVhcnMgb246IGJvZHksIGJyYWluIGFuZCBpbm5lciBoZWFydCBzZXBhcmF0aW5nOyB0aGUgaW5uZXIgaGVhcnQgd2F0Y2hpbmcgdGhpcyB3b3JsZCBsaWtlIGEgZmlsbSBmcm9tIG91dHNpZGUgaXQuPC9kZXNjcmlwdGlvbj4KICAgIDwvaXRlbT4KICAgIDxpdGVtPgogICAgICA8dGl0bGU+QWZ0ZXIgQXR0YWluaW5nIHRoZSBEYW8sIGEgSGlnaGVyLUxldmVsIENvbnNjaW91c25lc3MgQXBwZWFycyDigJQgTGlrZSBhIFJvYm90IFdha2luZyBVcDwvdGl0bGU+CiAgICAgIDxsaW5rPmh0dHBzOi8vd3d3LmNob25neWFuZ2ppbmcuY29tLzIwMjUvMTEvMTEvYWZ0ZXItZW5saWdodGVubWVudC1odW1hbnMtZGV2ZWxvcC1hLWhpZ2hlci1sZXZlbC1jb25zY2lvdXNuZXNzLXNpbWlsYXItdG8tYS1yb2JvdC1nYWluaW5nLXNlbGYtYXdhcmVuZXNzLzwvbGluaz4KICAgICAgPHB1YkRhdGU+VHVlLCAxMSBOb3YgMjAyNSAwMDowMDowMCArMDAwMDwvcHViRGF0ZT4KICAgICAgPGd1aWQ+aHR0cHM6Ly93d3cuY2hvbmd5YW5namluZy5jb20vMjAyNS8xMS8xMS9hZnRlci1lbmxpZ2h0ZW5tZW50LWh1bWFucy1kZXZlbG9wLWEtaGlnaGVyLWxldmVsLWNvbnNjaW91c25lc3Mtc2ltaWxhci10by1hLXJvYm90LWdhaW5pbmctc2VsZi1hd2FyZW5lc3MvPC9ndWlkPgogICAgICA8ZGVzY3JpcHRpb24+QWJvdXQgYSB5ZWFyIGFuZCBhIGhhbGYgYWZ0ZXIgYXR0YWluaW5nIHRoZSBEYW86IHRoZSBpbm5lciBoZWFydCBpcyBhIGhpZ2hlci1sZXZlbCBjb25zY2lvdXNuZXNzLCBsaWtlIG9uZSByb2JvdCBzdWRkZW5seSBiZWNvbWluZyBhd2FyZSBvZiBpdHNlbGYuPC9kZXNjcmlwdGlvbj4KICAgIDwvaXRlbT4KICAgIDxpdGVtPgogICAgICA8dGl0bGU+TXkgUHJlc2VudCBTdGF0ZTogdGhlIEZlZWxpbmcgb2YgSGF2aW5nIEF0dGFpbmVkIHRoZSBEYW8gSXMgRmFkaW5nPC90aXRsZT4KICAgICAgPGxpbms+aHR0cHM6Ly93d3cuY2hvbmd5YW5namluZy5jb20vMjAyNS8xMS8xMC9jdXJyZW50LXN0YXRlLWFmdGVyLWVubGlnaHRlbm1lbnQtdGhlLWZhZGluZy1vZi10aGUtZW5saWdodGVuZWQtZmVlbGluZy88L2xpbms+CiAgICAgIDxwdWJEYXRlPk1vbiwgMTAgTm92IDIwMjUgMDA6MDA6MDAgKzAwMDA8L3B1YkRhdGU+CiAgICAgIDxndWlkPmh0dHBzOi8vd3d3LmNob25neWFuZ2ppbmcuY29tLzIwMjUvMTEvMTAvY3VycmVudC1zdGF0ZS1hZnRlci1lbmxpZ2h0ZW5tZW50LXRoZS1mYWRpbmctb2YtdGhlLWVubGlnaHRlbmVkLWZlZWxpbmcvPC9ndWlkPgogICAgICA8ZGVzY3JpcHRpb24+VGhlIGZlZWxpbmcgb2YgaGF2aW5nIGF0dGFpbmVkIHRoZSBEYW8gaXMgZmFkaW5nOyBvbmx5IGEgc21hbGwgc2VlZCBvZiBpdCBpcyBsZWZ0IGluIHRoZSBpbm5lciBoZWFydC48L2Rlc2NyaXB0aW9uPgogICAgPC9pdGVtPgogICAgPGl0ZW0+CiAgICAgIDx0aXRsZT5BZnRlciBBdHRhaW5pbmcgdGhlIERhbzogdGhlIEdvZCYjMzk7cy1FeWUgVmlldyBvZiB0aGUgV29ybGQsIFBlb3BsZSBhbmQgVGhpbmdzPC90aXRsZT4KICAgICAgPGxpbms+aHR0cHM6Ly93d3cuY2hvbmd5YW5namluZy5jb20vMjAyNS8xMS8wNS9hZnRlci1hdHRhaW5pbmctZW5saWdodGVubWVudC1lbnRlcmluZy10aGUtZ29kLXBlcnNwZWN0aXZlLW1vZGUtb2Ytc2VlaW5nLXRoZS13b3JsZC1wZW9wbGUtYW5kLWFsbC10aGluZ3MvPC9saW5rPgogICAgICA8cHViRGF0ZT5XZWQsIDA1IE5vdiAyMDI1IDAwOjAwOjAwICswMDAwPC9wdWJEYXRlPgogICAgICA8Z3VpZD5odHRwczovL3d3dy5jaG9uZ3lhbmdqaW5nLmNvbS8yMDI1LzExLzA1L2FmdGVyLWF0dGFpbmluZy1lbmxpZ2h0ZW5tZW50LWVudGVyaW5nLXRoZS1nb2QtcGVyc3BlY3RpdmUtbW9kZS1vZi1zZWVpbmctdGhlLXdvcmxkLXBlb3BsZS1hbmQtYWxsLXRoaW5ncy88L2d1aWQ+CiAgICAgIDxkZXNjcmlwdGlvbj5XaGF0IEkgY2FsbCB0aGUgR29kJmFtcDsjMzk7cy1leWUgdmlldzogYW4gaW5uZXIgaGVhcnQgaXMgYm9ybiBhZnRlciBhdHRhaW5pbmcgdGhlIERhbywgd2F0Y2hlcyB0aGUgd29ybGQsIGFuZCB0aGVuIHRoaXMgdmlldyBhcnJpdmVzIG9uIGl0cyBvd24uPC9kZXNjcmlwdGlvbj4KICAgIDwvaXRlbT4KICAgIDxpdGVtPgogICAgICA8dGl0bGU+QWZ0ZXIgQXR0YWluaW5nIHRoZSBEYW8sIHRoZSBXb3JsZCBhbmQgdGhlIFBlb3BsZSBBcm91bmQgTWUgS2VlcCBDaGFuZ2luZzwvdGl0bGU+CiAgICAgIDxsaW5rPmh0dHBzOi8vd3d3LmNob25neWFuZ2ppbmcuY29tLzIwMjUvMTAvMjkvYWZ0ZXItYXR0YWluaW5nLWVubGlnaHRlbm1lbnQtYm90aC10aGUtd29ybGQtYW5kLWh1bWFuaXR5LWFyZS1ldm9sdmluZy1zcGlyaXR1YWxseS88L2xpbms+CiAgICAgIDxwdWJEYXRlPldlZCwgMjkgT2N0IDIwMjUgMDA6MDA6MDAgKzAwMDA8L3B1YkRhdGU+CiAgICAgIDxndWlkPmh0dHBzOi8vd3d3LmNob25neWFuZ2ppbmcuY29tLzIwMjUvMTAvMjkvYWZ0ZXItYXR0YWluaW5nLWVubGlnaHRlbm1lbnQtYm90aC10aGUtd29ybGQtYW5kLWh1bWFuaXR5LWFyZS1ldm9sdmluZy1zcGlyaXR1YWxseS88L2d1aWQ+CiAgICAgIDxkZXNjcmlwdGlvbj5TaW5jZSBhdHRhaW5pbmcgdGhlIERhbywgdGhlIHBlb3BsZSBhcm91bmQgbWUga25vdyBtb3JlIGFib3V0IHRoZSBwcmFjdGljZSBhbmQgcHJhY3RpY2UtcmVsYXRlZCBpbmZvcm1hdGlvbiBrZWVwcyBpbmNyZWFzaW5nLjwvZGVzY3JpcHRpb24+CiAgICA8L2l0ZW0+CiAgICA8aXRlbT4KICAgICAgPHRpdGxlPlRoZSBTdGFnZXMgb2YgVGhvdWdodCBhbmQgRmVlbGluZyBBZnRlciBBdHRhaW5pbmcgdGhlIERhbzwvdGl0bGU+CiAgICAgIDxsaW5rPmh0dHBzOi8vd3d3LmNob25neWFuZ2ppbmcuY29tLzIwMjUvMTAvMjgvdGhlLXN0YWdlcy1vZi1tZW50YWwtYW5kLWVtb3Rpb25hbC1zdGF0ZXMtYWZ0ZXItYXR0YWluaW5nLWVubGlnaHRlbm1lbnQvPC9saW5rPgogICAgICA8cHViRGF0ZT5UdWUsIDI4IE9jdCAyMDI1IDAwOjAwOjAwICswMDAwPC9wdWJEYXRlPgogICAgICA8Z3VpZD5odHRwczovL3d3dy5jaG9uZ3lhbmdqaW5nLmNvbS8yMDI1LzEwLzI4L3RoZS1zdGFnZXMtb2YtbWVudGFsLWFuZC1lbW90aW9uYWwtc3RhdGVzLWFmdGVyLWF0dGFpbmluZy1lbmxpZ2h0ZW5tZW50LzwvZ3VpZD4KICAgICAgPGRlc2NyaXB0aW9uPkFib3V0IGEgeWVhciBhZnRlciBhdHRhaW5pbmcgdGhlIERhbywgbXkgdGhvdWdodHMsIGZlZWxpbmdzIGFuZCBzdGF0ZSBoYWQgZ29uZSB0aHJvdWdoIHRocmVlIGRpc3RpbmN0IHN0YWdlcy48L2Rlc2NyaXB0aW9uPgogICAgPC9pdGVtPgogICAgPGl0ZW0+CiAgICAgIDx0aXRsZT5Bbm90aGVyIFdheSB0byBBdHRhaW4gdGhlIERhbyDigJQgTGV0dGluZyBHbyBvZiB0aGUgUHJhY3RpY2U8L3RpdGxlPgogICAgICA8bGluaz5odHRwczovL3d3dy5jaG9uZ3lhbmdqaW5nLmNvbS8yMDI1LzEwLzI2L2Fub3RoZXItd2F5LXRvLWF0dGFpbi1lbmxpZ2h0ZW5tZW50LWxldHRpbmctZ28tb2YtY3VsdGl2YXRpb24vPC9saW5rPgogICAgICA8cHViRGF0ZT5TdW4sIDI2IE9jdCAyMDI1IDAwOjAwOjAwICswMDAwPC9wdWJEYXRlPgogICAgICA8Z3VpZD5odHRwczovL3d3dy5jaG9uZ3lhbmdqaW5nLmNvbS8yMDI1LzEwLzI2L2Fub3RoZXItd2F5LXRvLWF0dGFpbi1lbmxpZ2h0ZW5tZW50LWxldHRpbmctZ28tb2YtY3VsdGl2YXRpb24vPC9ndWlkPgogICAgICA8ZGVzY3JpcHRpb24+QW5vdGhlciB3YXkgdG8gYXR0YWluIHRoZSBEYW86IGxldCBnbyBvZiBldmVyeXRoaW5nLCB0aGVuIGxldCBnbyBvZiBsZXR0aW5nIGdvIGl0c2VsZi48L2Rlc2NyaXB0aW9uPgogICAgPC9pdGVtPgogICAgPGl0ZW0+CiAgICAgIDx0aXRsZT5Ib3cgYW4gT3JkaW5hcnkgUGVyc29uIEJlZ2lucyB0aGUgUHJhY3RpY2U8L3RpdGxlPgogICAgICA8bGluaz5odHRwczovL3d3dy5jaG9uZ3lhbmdqaW5nLmNvbS8yMDI1LzEwLzIxL2hvdy10by1iZWdpbi10aGUtcGF0aC1vZi1jdWx0aXZhdGlvbi88L2xpbms+CiAgICAgIDxwdWJEYXRlPlR1ZSwgMjEgT2N0IDIwMjUgMDA6MDA6MDAgKzAwMDA8L3B1YkRhdGU+CiAgICAgIDxndWlkPmh0dHBzOi8vd3d3LmNob25neWFuZ2ppbmcuY29tLzIwMjUvMTAvMjEvaG93LXRvLWJlZ2luLXRoZS1wYXRoLW9mLWN1bHRpdmF0aW9uLzwvZ3VpZD4KICAgICAgPGRlc2NyaXB0aW9uPkVkaXRlZCBvbiBBdWd1c3QgMTcsIDIwMjEuIFRoaXMgYXJ0aWNsZSBpcyBmb3Igb3JkaW5hcnkgcGVvcGxlOyB0aGVyZSBhcmUgdHdvIHJvYWRzIGluIGxpZmUsIHNjaWVuY2UgYW5kIHRoZSBwcmFjdGljZS48L2Rlc2NyaXB0aW9uPgogICAgPC9pdGVtPgogICAgPGl0ZW0+CiAgICAgIDx0aXRsZT5Ib3cgSSBBdHRhaW5lZCB0aGUgRGFvLCBhbmQgV2hhdCBUaGF0IFN0YXRlIElzPC90aXRsZT4KICAgICAgPGxpbms+aHR0cHM6Ly93d3cuY2hvbmd5YW5namluZy5jb20vMjAyNS8xMC8yMS9ob3ctaS1hdHRhaW5lZC10aGUtZGFvLXdoYXQtaXQtbWVhbnMtdG8tYmUtZW5saWdodGVuZWQvPC9saW5rPgogICAgICA8cHViRGF0ZT5UdWUsIDIxIE9jdCAyMDI1IDAwOjAwOjAwICswMDAwPC9wdWJEYXRlPgogICAgICA8Z3VpZD5odHRwczovL3d3dy5jaG9uZ3lhbmdqaW5nLmNvbS8yMDI1LzEwLzIxL2hvdy1pLWF0dGFpbmVkLXRoZS1kYW8td2hhdC1pdC1tZWFucy10by1iZS1lbmxpZ2h0ZW5lZC88L2d1aWQ+CiAgICAgIDxkZXNjcmlwdGlvbj5FZGl0ZWQgb24gSnVseSAyNywgMjAyMS4gQWZ0ZXIgYWJvdXQgdGVuIHllYXJzIG9mIHNpdHRpbmcsIG91dC1vZi1ib2R5IGV4cGVyaWVuY2VzIGFuZCByZWFkaW5nIHNjcmlwdHVyZXMsIEkgYXR0YWluZWQgdGhlIERhbyBhcm91bmQgc3ByaW5nIG9yIGF1dHVtbiBvZiAyMDIwLjwvZGVzY3JpcHRpb24+CiAgICA8L2l0ZW0+CiAgICA8aXRlbT4KICAgICAgPHRpdGxlPlRoZSBNZXRob2Qgb2YgUHJhY3RpY2UsIGFuZCB0aGUgV2F5IHRvIEF0dGFpbiB0aGUgRGFvPC90aXRsZT4KICAgICAgPGxpbms+aHR0cHM6Ly93d3cuY2hvbmd5YW5namluZy5jb20vMjAyNS8xMC8yMS9tZXRob2RzLW9mLWN1bHRpdmF0aW9uLXRoZS13YXktdG8tYXR0YWluLWVubGlnaHRlbm1lbnQvPC9saW5rPgogICAgICA8cHViRGF0ZT5UdWUsIDIxIE9jdCAyMDI1IDAwOjAwOjAwICswMDAwPC9wdWJEYXRlPgogICAgICA8Z3VpZD5odHRwczovL3d3dy5jaG9uZ3lhbmdqaW5nLmNvbS8yMDI1LzEwLzIxL21ldGhvZHMtb2YtY3VsdGl2YXRpb24tdGhlLXdheS10by1hdHRhaW4tZW5saWdodGVubWVudC88L2d1aWQ+CiAgICAgIDxkZXNjcmlwdGlvbj5Gb3IgcGVvcGxlIHdobyBhbHJlYWR5IHByYWN0aWNlOiB0aGUgbWV0aG9kIGlzIGdvYWwsIHRoZW9yeSBhbmQgcmVhbCBwcmFjdGljZSB3b3JraW5nIHRvZ2V0aGVyLCBhbmQgdGhlIHJlc3QgaXMgdXAgdG8gZmF0ZS48L2Rlc2NyaXB0aW9uPgogICAgPC9pdGVtPgogICAgPGl0ZW0+CiAgICAgIDx0aXRsZT5BYm91dCBNZTwvdGl0bGU+CiAgICAgIDxsaW5rPmh0dHBzOi8vd3d3LmNob25neWFuZ2ppbmcuY29tL2Fib3V0LW1lLzwvbGluaz4KICAgICAgPHB1YkRhdGU+TW9uLCAyMCBPY3QgMjAyNSAwMDowMDowMCArMDAwMDwvcHViRGF0ZT4KICAgICAgPGd1aWQ+aHR0cHM6Ly93d3cuY2hvbmd5YW5namluZy5jb20vYWJvdXQtbWUvPC9ndWlkPgogICAgICA8ZGVzY3JpcHRpb24+Jmx0O3AmZ3Q7TXkgbmFtZSBpcyBHYWkgQ2hvbmd5YW5nLiBJIHdhcyBib3JuIGluIDE5ODQgaW4gWmhlbmd6aG91LCBIZW5hbiwgQ2hpbmEuIEkgYW0gYSBwcm9ncmFtbWVyLiZsdDsvcCZndDsKJmx0O3AmZ3Q7SSBzdGFydGVkIHdvcmtpbmcgYXQgMTguIEluIG15IHR3ZW50aWVzIEkgY2FtZSBhY3Jvc3MgdGhlIHBhdGggb2YgdGhlIHByYWN0aWNlLCBhbmQgZm9yIG1vcmUgdGhhbiB0ZW4geWVhcnMgSSBwcmFjdGljZWQgd2hpbGUgd29ya2luZy4gSW4gdGhlIHN1bW1lciBhbmQgYXV0dW1uIG9mIDIwMjAgSSBhdHRhaW5lZCB0aGUgRGFvLiZsdDsvcCZndDsKJmx0O3AmZ3Q7SW4gMjAyMyBJIHdyb3RlIHRoZSBDaG9uZyBZYW5nIEppbmcuIFRoZSBmdWxsIHRleHQgaXMgb24gJmx0O2EgaHJlZj0mIzM0Oy4vJiMzNDsmZ3Q7dGhlIGhvbWUgcGFnZSZsdDsvYSZndDsuIEFuIG9mZmxpbmUgV29yZCB2ZXJzaW9uIGlzICZsdDthIGhyZWY9JiMzNDsuL2Rvd25sb2FkLWNob25nLXlhbmctamluZy8mIzM0OyZndDthdmFpbGFibGUgZm9yIGRvd25sb2FkJmx0Oy9hJmd0Oy4mbHQ7L3AmZ3Q7PC9kZXNjcmlwdGlvbj4KICAgIDwvaXRlbT4KICAgIDxpdGVtPgogICAgICA8dGl0bGU+Q29udGFjdDwvdGl0bGU+CiAgICAgIDxsaW5rPmh0dHBzOi8vd3d3LmNob25neWFuZ2ppbmcuY29tL2NvbnRhY3QvPC9saW5rPgogICAgICA8cHViRGF0ZT5Nb24sIDIwIE9jdCAyMDI1IDAwOjAwOjAwICswMDAwPC9wdWJEYXRlPgogICAgICA8Z3VpZD5odHRwczovL3d3dy5jaG9uZ3lhbmdqaW5nLmNvbS9jb250YWN0LzwvZ3VpZD4KICAgICAgPGRlc2NyaXB0aW9uPiZsdDtwJmd0O0VtYWlsOiAmbHQ7YSBocmVmPSYjMzQ7bWFpbHRvOjE5ODRnYWlAMTYzLmNvbSYjMzQ7Jmd0OzE5ODRnYWlAMTYzLmNvbSZsdDsvYSZndDsmbHQ7L3AmZ3Q7CiZsdDtwJmd0O0Nob25nIFlhbmcgSmluZyAoQ2hpbmVzZSBXZWJzaXRlKTogJmx0O2EgaHJlZj0mIzM0O2h0dHBzOi8vd3d3LmdhaWNob25neWFuZy5jb20mIzM0OyZndDtodHRwczovL3d3dy5nYWljaG9uZ3lhbmcuY29tJmx0Oy9hJmd0OyZsdDsvcCZndDsKJmx0O3AmZ3Q7Q2hvbmcgWWFuZyBKaW5nIChFbmdsaXNoIFdlYnNpdGUpOiAmbHQ7YSBocmVmPSYjMzQ7aHR0cHM6Ly93d3cuY2hvbmd5YW5namluZy5jb20mIzM0OyZndDtodHRwczovL3d3dy5jaG9uZ3lhbmdqaW5nLmNvbSZsdDsvYSZndDsmbHQ7L3AmZ3Q7PC9kZXNjcmlwdGlvbj4KICAgIDwvaXRlbT4KICAgIDxpdGVtPgogICAgICA8dGl0bGU+RG93bmxvYWQgQ2hvbmcgWWFuZyBKaW5nPC90aXRsZT4KICAgICAgPGxpbms+aHR0cHM6Ly93d3cuY2hvbmd5YW5namluZy5jb20vZG93bmxvYWQtY2hvbmcteWFuZy1qaW5nLzwvbGluaz4KICAgICAgPHB1YkRhdGU+TW9uLCAyMCBPY3QgMjAyNSAwMDowMDowMCArMDAwMDwvcHViRGF0ZT4KICAgICAgPGd1aWQ+aHR0cHM6Ly93d3cuY2hvbmd5YW5namluZy5jb20vZG93bmxvYWQtY2hvbmcteWFuZy1qaW5nLzwvZ3VpZD4KICAgICAgPGRlc2NyaXB0aW9uPiZsdDtwJmd0O0Rvd25sb2FkIChDaGluZXNlIFdvcmQgdmVyc2lvbik6ICZsdDthIGhyZWY9JiMzNDtodHRwczovL3d3dy5nYWljaG9uZ3lhbmcuY29tLyVFOSU4NyU4RCVFOSU5OCVCMyVFNyVCQiU4Ri5kb2N4JiMzNDsmZ3Q7Q2hvbmcgWWFuZyBKaW5nJmx0Oy9hJmd0OyZsdDsvcCZndDsKJmx0O3AmZ3Q7RG93bmxvYWQgKEVuZ2xpc2ggV29yZCB2ZXJzaW9uKTogJmx0O2EgaHJlZj0mIzM0O2h0dHBzOi8vd3d3LmNob25neWFuZ2ppbmcuY29tL2Nob25neWFuZ2ppbmcuZG9jeCYjMzQ7Jmd0O0Nob25nIFlhbmcgSmluZyZsdDsvYSZndDsmbHQ7L3AmZ3Q7CiZsdDtwJmd0O1RoaXMgRW5nbGlzaCBlZGl0aW9uIGlzIHRyYW5zbGF0ZWQgZnJvbSB0aGUgQ2hpbmVzZSBvcmlnaW5hbC4gQSBmZXcgd29yZHMgaW4gdGhlIGJvb2sg4oCUIGFib3ZlIGFsbCAmYW1wO2xkcXVvO2F0dGFpbmluZyB0aGUgRGFvJmFtcDtyZHF1bzsg4oCUIGNhcnJ5IGEgbWVhbmluZyBzcGVjaWZpYyB0byBpdCwgYW5kIGFyZSBleHBsYWluZWQgd2hlcmUgdGhleSBmaXJzdCBhcHBlYXIuIElmIGEgcmVuZGVyaW5nIGlzIHVuY2VydGFpbiwgdGhlIENoaW5lc2Ugb3JpZ2luYWwgaXMgdGhlIGF1dGhvcml0eS4mbHQ7L3AmZ3Q7PC9kZXNjcmlwdGlvbj4KICAgIDwvaXRlbT4KICA8L2NoYW5uZWw+CjwvcnNzPgo=
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Chong Yang Jing</title>
+    <link>https://www.chongyangjing.com/</link>
+    <description>Recent content on Chong Yang Jing</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <copyright>Chong Yang Jing</copyright>
+    <lastBuildDate>Thu, 04 Dec 2025 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://www.chongyangjing.com/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Everything Is Arranged by Fate; Everything Is Fake</title>
+      <link>https://www.chongyangjing.com/2025/12/04/everything-is-predestined-everything-is-fake/</link>
+      <pubDate>Thu, 04 Dec 2025 00:00:00 +0000</pubDate>
+      <guid>https://www.chongyangjing.com/2025/12/04/everything-is-predestined-everything-is-fake/</guid>
+      <description>Recorded on March 18, 2025. I thought helping others attain the Dao would take me further; now I see everything is arranged by fate.</description>
+    </item>
+    <item>
+      <title>The True Self State Explains This World, the Universe, Space, Time, Fate, Life and Death</title>
+      <link>https://www.chongyangjing.com/2025/11/27/explaining-the-world-the-universe-space-time-fate-life-and-death-from-the-true-self-state-after-enlightenment/</link>
+      <pubDate>Thu, 27 Nov 2025 00:00:00 +0000</pubDate>
+      <guid>https://www.chongyangjing.com/2025/11/27/explaining-the-world-the-universe-space-time-fate-life-and-death-from-the-true-self-state-after-enlightenment/</guid>
+      <description>The true self, the true self state, and what they say about this world, other worlds, space, time, fate, life and death, and extraterrestrials.</description>
+    </item>
+    <item>
+      <title>Why We Practice, What Changes After Attaining the Dao, and Why We Are Alive</title>
+      <link>https://www.chongyangjing.com/2025/11/20/the-purpose-of-spiritual-practice-changes-after-enlightenment-and-the-meaning-of-existence/</link>
+      <pubDate>Thu, 20 Nov 2025 00:00:00 +0000</pubDate>
+      <guid>https://www.chongyangjing.com/2025/11/20/the-purpose-of-spiritual-practice-changes-after-enlightenment-and-the-meaning-of-existence/</guid>
+      <description>Why we practice, why we are alive, and how attaining the Dao feels now, two years on.</description>
+    </item>
+    <item>
+      <title>Seeing the World After Attaining the Dao: a Higher-Dimensional Perspective</title>
+      <link>https://www.chongyangjing.com/2025/11/18/seeing-the-world-after-enlightenment-viewing-reality-from-a-higher-dimensional-perspective/</link>
+      <pubDate>Tue, 18 Nov 2025 00:00:00 +0000</pubDate>
+      <guid>https://www.chongyangjing.com/2025/11/18/seeing-the-world-after-enlightenment-viewing-reality-from-a-higher-dimensional-perspective/</guid>
+      <description>First-person and third-person views across the body&amp;#39;s world, stillness, dreams and out-of-body states; attaining the Dao is the birth of the third-person perspective in the material world.</description>
+    </item>
+    <item>
+      <title>Nearly Two Years After Attaining the Dao: a Record of My Present State</title>
+      <link>https://www.chongyangjing.com/2025/11/13/nearly-two-years-after-enlightenment-a-record-of-my-current-state/</link>
+      <pubDate>Thu, 13 Nov 2025 00:00:00 +0000</pubDate>
+      <guid>https://www.chongyangjing.com/2025/11/13/nearly-two-years-after-enlightenment-a-record-of-my-current-state/</guid>
+      <description>Nearly two years on: body, brain and inner heart separating; the inner heart watching this world like a film from outside it.</description>
+    </item>
+    <item>
+      <title>After Attaining the Dao, a Higher-Level Consciousness Appears — Like a Robot Waking Up</title>
+      <link>https://www.chongyangjing.com/2025/11/11/after-enlightenment-humans-develop-a-higher-level-consciousness-similar-to-a-robot-gaining-self-awareness/</link>
+      <pubDate>Tue, 11 Nov 2025 00:00:00 +0000</pubDate>
+      <guid>https://www.chongyangjing.com/2025/11/11/after-enlightenment-humans-develop-a-higher-level-consciousness-similar-to-a-robot-gaining-self-awareness/</guid>
+      <description>About a year and a half after attaining the Dao: the inner heart is a higher-level consciousness, like one robot suddenly becoming aware of itself.</description>
+    </item>
+    <item>
+      <title>My Present State: the Feeling of Having Attained the Dao Is Fading</title>
+      <link>https://www.chongyangjing.com/2025/11/10/current-state-after-enlightenment-the-fading-of-the-enlightened-feeling/</link>
+      <pubDate>Mon, 10 Nov 2025 00:00:00 +0000</pubDate>
+      <guid>https://www.chongyangjing.com/2025/11/10/current-state-after-enlightenment-the-fading-of-the-enlightened-feeling/</guid>
+      <description>The feeling of having attained the Dao is fading; only a small seed of it is left in the inner heart.</description>
+    </item>
+    <item>
+      <title>After Attaining the Dao: the God&#39;s-Eye View of the World, People and Things</title>
+      <link>https://www.chongyangjing.com/2025/11/05/after-attaining-enlightenment-entering-the-god-perspective-mode-of-seeing-the-world-people-and-all-things/</link>
+      <pubDate>Wed, 05 Nov 2025 00:00:00 +0000</pubDate>
+      <guid>https://www.chongyangjing.com/2025/11/05/after-attaining-enlightenment-entering-the-god-perspective-mode-of-seeing-the-world-people-and-all-things/</guid>
+      <description>What I call the God&amp;#39;s-eye view: an inner heart is born after attaining the Dao, watches the world, and then this view arrives on its own.</description>
+    </item>
+    <item>
+      <title>After Attaining the Dao, the World and the People Around Me Keep Changing</title>
+      <link>https://www.chongyangjing.com/2025/10/29/after-attaining-enlightenment-both-the-world-and-humanity-are-evolving-spiritually/</link>
+      <pubDate>Wed, 29 Oct 2025 00:00:00 +0000</pubDate>
+      <guid>https://www.chongyangjing.com/2025/10/29/after-attaining-enlightenment-both-the-world-and-humanity-are-evolving-spiritually/</guid>
+      <description>Since attaining the Dao, the people around me know more about the practice and practice-related information keeps increasing.</description>
+    </item>
+    <item>
+      <title>The Stages of Thought and Feeling After Attaining the Dao</title>
+      <link>https://www.chongyangjing.com/2025/10/28/the-stages-of-mental-and-emotional-states-after-attaining-enlightenment/</link>
+      <pubDate>Tue, 28 Oct 2025 00:00:00 +0000</pubDate>
+      <guid>https://www.chongyangjing.com/2025/10/28/the-stages-of-mental-and-emotional-states-after-attaining-enlightenment/</guid>
+      <description>About a year after attaining the Dao, my thoughts, feelings and state had gone through three distinct stages.</description>
+    </item>
+    <item>
+      <title>Another Way to Attain the Dao — Letting Go of the Practice</title>
+      <link>https://www.chongyangjing.com/2025/10/26/another-way-to-attain-enlightenment-letting-go-of-cultivation/</link>
+      <pubDate>Sun, 26 Oct 2025 00:00:00 +0000</pubDate>
+      <guid>https://www.chongyangjing.com/2025/10/26/another-way-to-attain-enlightenment-letting-go-of-cultivation/</guid>
+      <description>Another way to attain the Dao: let go of everything, then let go of letting go itself.</description>
+    </item>
+    <item>
+      <title>How an Ordinary Person Begins the Practice</title>
+      <link>https://www.chongyangjing.com/2025/10/21/how-to-begin-the-path-of-cultivation/</link>
+      <pubDate>Tue, 21 Oct 2025 00:00:00 +0000</pubDate>
+      <guid>https://www.chongyangjing.com/2025/10/21/how-to-begin-the-path-of-cultivation/</guid>
+      <description>Edited on August 17, 2021. This article is for ordinary people; there are two roads in life, science and the practice.</description>
+    </item>
+    <item>
+      <title>How I Attained the Dao, and What That State Is</title>
+      <link>https://www.chongyangjing.com/2025/10/21/how-i-attained-the-dao-what-it-means-to-be-enlightened/</link>
+      <pubDate>Tue, 21 Oct 2025 00:00:00 +0000</pubDate>
+      <guid>https://www.chongyangjing.com/2025/10/21/how-i-attained-the-dao-what-it-means-to-be-enlightened/</guid>
+      <description>Edited on July 27, 2021. After about ten years of sitting, out-of-body experiences and reading scriptures, I attained the Dao around spring or autumn of 2020.</description>
+    </item>
+    <item>
+      <title>The Method of Practice, and the Way to Attain the Dao</title>
+      <link>https://www.chongyangjing.com/2025/10/21/methods-of-cultivation-the-way-to-attain-enlightenment/</link>
+      <pubDate>Tue, 21 Oct 2025 00:00:00 +0000</pubDate>
+      <guid>https://www.chongyangjing.com/2025/10/21/methods-of-cultivation-the-way-to-attain-enlightenment/</guid>
+      <description>For people who already practice: the method is goal, theory and real practice working together, and the rest is up to fate.</description>
+    </item>
+    <item>
+      <title>About Me</title>
+      <link>https://www.chongyangjing.com/about-me/</link>
+      <pubDate>Mon, 20 Oct 2025 00:00:00 +0000</pubDate>
+      <guid>https://www.chongyangjing.com/about-me/</guid>
+      <description>&lt;p&gt;My name is Gai Chongyang. I was born in 1984 in Zhengzhou, Henan, China. I am a programmer.&lt;/p&gt;
+&lt;p&gt;I started working at 18. In my twenties I came across the path of the practice, and for more than ten years I practiced while working. In the summer and autumn of 2020 I attained the Dao.&lt;/p&gt;
+&lt;p&gt;In 2023 I wrote the Chong Yang Jing. The full text is on &lt;a href=&#34;./&#34;&gt;the home page&lt;/a&gt;. An offline Word version is &lt;a href=&#34;./download-chong-yang-jing/&#34;&gt;available for download&lt;/a&gt;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Contact</title>
+      <link>https://www.chongyangjing.com/contact/</link>
+      <pubDate>Mon, 20 Oct 2025 00:00:00 +0000</pubDate>
+      <guid>https://www.chongyangjing.com/contact/</guid>
+      <description>&lt;p&gt;Email: &lt;a href=&#34;mailto:1984gai@163.com&#34;&gt;1984gai@163.com&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Chong Yang Jing (Chinese Website): &lt;a href=&#34;https://www.gaichongyang.com&#34;&gt;https://www.gaichongyang.com&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Chong Yang Jing (English Website): &lt;a href=&#34;https://www.chongyangjing.com&#34;&gt;https://www.chongyangjing.com&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Download Chong Yang Jing</title>
+      <link>https://www.chongyangjing.com/download-chong-yang-jing/</link>
+      <pubDate>Mon, 20 Oct 2025 00:00:00 +0000</pubDate>
+      <guid>https://www.chongyangjing.com/download-chong-yang-jing/</guid>
+      <description>&lt;p&gt;Download (Chinese Word version): &lt;a href=&#34;https://www.gaichongyang.com/%E9%87%8D%E9%98%B3%E7%BB%8F.docx&#34;&gt;Chong Yang Jing&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Download (English Word version): &lt;a href=&#34;https://www.chongyangjing.com/chongyangjing.docx&#34;&gt;Chong Yang Jing&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;This English edition is translated from the Chinese original. A few words in the book — above all &amp;ldquo;attaining the Dao&amp;rdquo; — carry a meaning specific to it, and are explained where they first appear. If a rendering is uncertain, the Chinese original is the authority.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

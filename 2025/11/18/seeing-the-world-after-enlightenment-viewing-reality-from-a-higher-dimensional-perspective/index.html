@@ -1,1 +1,346 @@
-PCFET0NUWVBFIGh0bWw+CjxodG1sIGxhbmc9ImVuIiBkaXI9ImF1dG8iIGRhdGEtdGhlbWU9ImF1dG8iPgoKPGhlYWQ+PG1ldGEgY2hhcnNldD0idXRmLTgiPgo8bWV0YSBodHRwLWVxdWl2PSJYLVVBLUNvbXBhdGlibGUiIGNvbnRlbnQ9IklFPWVkZ2UiPgo8bWV0YSBuYW1lPSJ2aWV3cG9ydCIgY29udGVudD0id2lkdGg9ZGV2aWNlLXdpZHRoLCBpbml0aWFsLXNjYWxlPTEsIHNocmluay10by1maXQ9bm8iPgo8bWV0YSBuYW1lPSJyb2JvdHMiIGNvbnRlbnQ9ImluZGV4LCBmb2xsb3ciPgo8dGl0bGU+U2VlaW5nIHRoZSBXb3JsZCBBZnRlciBBdHRhaW5pbmcgdGhlIERhbzogYSBIaWdoZXItRGltZW5zaW9uYWwgUGVyc3BlY3RpdmUgfCBDaG9uZyBZYW5nIEppbmc8L3RpdGxlPgo8bWV0YSBuYW1lPSJrZXl3b3JkcyIgY29udGVudD0iIj4KPG1ldGEgbmFtZT0iZGVzY3JpcHRpb24iIGNvbnRlbnQ9IkZpcnN0LXBlcnNvbiBhbmQgdGhpcmQtcGVyc29uIHZpZXdzIGFjcm9zcyB0aGUgYm9keSYjMzk7cyB3b3JsZCwgc3RpbGxuZXNzLCBkcmVhbXMgYW5kIG91dC1vZi1ib2R5IHN0YXRlczsgYXR0YWluaW5nIHRoZSBEYW8gaXMgdGhlIGJpcnRoIG9mIHRoZSB0aGlyZC1wZXJzb24gcGVyc3BlY3RpdmUgaW4gdGhlIG1hdGVyaWFsIHdvcmxkLiI+CjxtZXRhIG5hbWU9ImF1dGhvciIgY29udGVudD0iIj4KPGxpbmsgcmVsPSJjYW5vbmljYWwiIGhyZWY9Imh0dHBzOi8vd3d3LmNob25neWFuZ2ppbmcuY29tLzIwMjUvMTEvMTgvc2VlaW5nLXRoZS13b3JsZC1hZnRlci1lbmxpZ2h0ZW5tZW50LXZpZXdpbmctcmVhbGl0eS1mcm9tLWEtaGlnaGVyLWRpbWVuc2lvbmFsLXBlcnNwZWN0aXZlLyI+CjxsaW5rIGNyb3Nzb3JpZ2luPSJhbm9ueW1vdXMiIGhyZWY9Ii4uLy4uLy4uLy4uL2Fzc2V0cy9jc3Mvc3R5bGVzaGVldC45NWFlNmU5Njg5YmQwMDM3NDU2Mzc1NjI5ZjQxMWFjYmY4ZWQ3NmUwZTlhNzU5OTkwMGFkMjgxZjk1MjZkZWU2LmNzcyIgaW50ZWdyaXR5PSJzaGEyNTYtbGE1dWxvbTlBRGRGWTNWaW4wRWF5L2p0ZHVEcHAxbVpBSzBvSDVVbTN1WT0iIHJlbD0icHJlbG9hZCBzdHlsZXNoZWV0IiBhcz0ic3R5bGUiPgo8bGluayByZWw9Imljb24iIGhyZWY9Imh0dHBzOi8vd3d3LmNob25neWFuZ2ppbmcuY29tL2Zhdmljb24uaWNvIj4KPGxpbmsgcmVsPSJpY29uIiB0eXBlPSJpbWFnZS9wbmciIHNpemVzPSIxNngxNiIgaHJlZj0iaHR0cHM6Ly93d3cuY2hvbmd5YW5namluZy5jb20vZmF2aWNvbi0xNngxNi5wbmciPgo8bGluayByZWw9Imljb24iIHR5cGU9ImltYWdlL3BuZyIgc2l6ZXM9IjMyeDMyIiBocmVmPSJodHRwczovL3d3dy5jaG9uZ3lhbmdqaW5nLmNvbS9mYXZpY29uLTMyeDMyLnBuZyI+CjxsaW5rIHJlbD0iYXBwbGUtdG91Y2gtaWNvbiIgaHJlZj0iaHR0cHM6Ly93d3cuY2hvbmd5YW5namluZy5jb20vYXBwbGUtdG91Y2gtaWNvbi5wbmciPgo8bGluayByZWw9Im1hc2staWNvbiIgaHJlZj0iaHR0cHM6Ly93d3cuY2hvbmd5YW5namluZy5jb20vc2FmYXJpLXBpbm5lZC10YWIuc3ZnIj4KPG1ldGEgbmFtZT0idGhlbWUtY29sb3IiIGNvbnRlbnQ9IiMyZTJlMzMiPgo8bWV0YSBuYW1lPSJtc2FwcGxpY2F0aW9uLVRpbGVDb2xvciIgY29udGVudD0iIzJlMmUzMyI+CjxsaW5rIHJlbD0iYWx0ZXJuYXRlIiBocmVmbGFuZz0iZW4iIGhyZWY9Imh0dHBzOi8vd3d3LmNob25neWFuZ2ppbmcuY29tLzIwMjUvMTEvMTgvc2VlaW5nLXRoZS13b3JsZC1hZnRlci1lbmxpZ2h0ZW5tZW50LXZpZXdpbmctcmVhbGl0eS1mcm9tLWEtaGlnaGVyLWRpbWVuc2lvbmFsLXBlcnNwZWN0aXZlLyI+Cjxub3NjcmlwdD4KICAgIDxzdHlsZT4KICAgICAgICAjdGhlbWUtdG9nZ2xlLAogICAgICAgIC50b3AtbGluayB7CiAgICAgICAgICAgIGRpc3BsYXk6IG5vbmU7CiAgICAgICAgfQoKICAgIDwvc3R5bGU+CiAgICA8c3R5bGU+CiAgICAgICAgQG1lZGlhIChwcmVmZXJzLWNvbG9yLXNjaGVtZTogZGFyaykgewogICAgICAgICAgICA6cm9vdCB7CiAgICAgICAgICAgICAgICAtLXRoZW1lOiByZ2IoMjksIDMwLCAzMik7CiAgICAgICAgICAgICAgICAtLWVudHJ5OiByZ2IoNDYsIDQ2LCA1MSk7CiAgICAgICAgICAgICAgICAtLXByaW1hcnk6IHJnYigyMTgsIDIxOCwgMjE5KTsKICAgICAgICAgICAgICAgIC0tc2Vjb25kYXJ5OiByZ2IoMTU1LCAxNTYsIDE1Nyk7CiAgICAgICAgICAgICAgICAtLXRlcnRpYXJ5OiByZ2IoNjUsIDY2LCA2OCk7CiAgICAgICAgICAgICAgICAtLWNvbnRlbnQ6IHJnYigxOTYsIDE5NiwgMTk3KTsKICAgICAgICAgICAgICAgIC0tY29kZS1ibG9jay1iZzogcmdiKDQ2LCA0NiwgNTEpOwogICAgICAgICAgICAgICAgLS1jb2RlLWJnOiByZ2IoNTUsIDU2LCA2Mik7CiAgICAgICAgICAgICAgICAtLWJvcmRlcjogcmdiKDUxLCA1MSwgNTEpOwogICAgICAgICAgICAgICAgY29sb3Itc2NoZW1lOiBkYXJrOwogICAgICAgICAgICB9CgogICAgICAgICAgICAubGlzdCB7CiAgICAgICAgICAgICAgICBiYWNrZ3JvdW5kOiB2YXIoLS10aGVtZSk7CiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIC50b2MgewogICAgICAgICAgICAgICAgYmFja2dyb3VuZDogdmFyKC0tZW50cnkpOwogICAgICAgICAgICB9CiAgICAgICAgfQoKICAgIDwvc3R5bGU+Cjwvbm9zY3JpcHQ+CjxzY3JpcHQ+CiAgICBpZiAobG9jYWxTdG9yYWdlLmdldEl0ZW0oInByZWYtdGhlbWUiKSA9PT0gImRhcmsiKSB7CiAgICAgICAgZG9jdW1lbnQucXVlcnlTZWxlY3RvcigiaHRtbCIpLmRhdGFzZXQudGhlbWUgPSAnZGFyayc7CiAgICB9IGVsc2UgaWYgKGxvY2FsU3RvcmFnZS5nZXRJdGVtKCJwcmVmLXRoZW1lIikgPT09ICJsaWdodCIpIHsKICAgICAgIGRvY3VtZW50LnF1ZXJ5U2VsZWN0b3IoImh0bWwiKS5kYXRhc2V0LnRoZW1lID0gJ2xpZ2h0JzsKICAgIH0gZWxzZSBpZiAod2luZG93Lm1hdGNoTWVkaWEoJyhwcmVmZXJzLWNvbG9yLXNjaGVtZTogZGFyayknKS5tYXRjaGVzKSB7CiAgICAgICAgZG9jdW1lbnQucXVlcnlTZWxlY3RvcigiaHRtbCIpLmRhdGFzZXQudGhlbWUgPSAnZGFyayc7CiAgICB9IGVsc2UgewogICAgICAgIGRvY3VtZW50LnF1ZXJ5U2VsZWN0b3IoImh0bWwiKS5kYXRhc2V0LnRoZW1lID0gJ2xpZ2h0JzsKICAgIH0KCjwvc2NyaXB0Pgo8c2NyaXB0IGFzeW5jIHNyYz0iaHR0cHM6Ly93d3cuZ29vZ2xldGFnbWFuYWdlci5jb20vZ3RhZy9qcz9pZD1HLVc2SjVFUVRKUEYiPjwvc2NyaXB0Pgo8c2NyaXB0PgogIHdpbmRvdy5kYXRhTGF5ZXIgPSB3aW5kb3cuZGF0YUxheWVyIHx8IFtdOwogIGZ1bmN0aW9uIGd0YWcoKXtkYXRhTGF5ZXIucHVzaChhcmd1bWVudHMpO30KICBndGFnKCdqcycsIG5ldyBEYXRlKCkpOwogIGd0YWcoJ2NvbmZpZycsICdHLVc2SjVFUVRKUEYnKTsKPC9zY3JpcHQ+CjxtZXRhIHByb3BlcnR5PSJvZzp1cmwiIGNvbnRlbnQ9Imh0dHBzOi8vd3d3LmNob25neWFuZ2ppbmcuY29tLzIwMjUvMTEvMTgvc2VlaW5nLXRoZS13b3JsZC1hZnRlci1lbmxpZ2h0ZW5tZW50LXZpZXdpbmctcmVhbGl0eS1mcm9tLWEtaGlnaGVyLWRpbWVuc2lvbmFsLXBlcnNwZWN0aXZlLyI+CiAgPG1ldGEgcHJvcGVydHk9Im9nOnNpdGVfbmFtZSIgY29udGVudD0iQ2hvbmcgWWFuZyBKaW5nIj4KICA8bWV0YSBwcm9wZXJ0eT0ib2c6dGl0bGUiIGNvbnRlbnQ9IlNlZWluZyB0aGUgV29ybGQgQWZ0ZXIgQXR0YWluaW5nIHRoZSBEYW86IGEgSGlnaGVyLURpbWVuc2lvbmFsIFBlcnNwZWN0aXZlIj4KICA8bWV0YSBwcm9wZXJ0eT0ib2c6ZGVzY3JpcHRpb24iIGNvbnRlbnQ9IkZpcnN0LXBlcnNvbiBhbmQgdGhpcmQtcGVyc29uIHZpZXdzIGFjcm9zcyB0aGUgYm9keSYjMzk7cyB3b3JsZCwgc3RpbGxuZXNzLCBkcmVhbXMgYW5kIG91dC1vZi1ib2R5IHN0YXRlczsgYXR0YWluaW5nIHRoZSBEYW8gaXMgdGhlIGJpcnRoIG9mIHRoZSB0aGlyZC1wZXJzb24gcGVyc3BlY3RpdmUgaW4gdGhlIG1hdGVyaWFsIHdvcmxkLiI+CiAgPG1ldGEgcHJvcGVydHk9Im9nOmxvY2FsZSIgY29udGVudD0iZW4iPgogIDxtZXRhIHByb3BlcnR5PSJvZzp0eXBlIiBjb250ZW50PSJhcnRpY2xlIj4KICAgIDxtZXRhIHByb3BlcnR5PSJhcnRpY2xlOnNlY3Rpb24iIGNvbnRlbnQ9ImV4cGVyaWVuY2UiPgogICAgPG1ldGEgcHJvcGVydHk9ImFydGljbGU6cHVibGlzaGVkX3RpbWUiIGNvbnRlbnQ9IjIwMjUtMTEtMThUMDA6MDA6MDArMDA6MDAiPgogICAgPG1ldGEgcHJvcGVydHk9ImFydGljbGU6bW9kaWZpZWRfdGltZSIgY29udGVudD0iMjAyNS0xMS0xOFQwMDowMDowMCswMDowMCI+CgogIDxtZXRhIG5hbWU9InR3aXR0ZXI6Y2FyZCIgY29udGVudD0ic3VtbWFyeSI+CiAgPG1ldGEgbmFtZT0idHdpdHRlcjp0aXRsZSIgY29udGVudD0iU2VlaW5nIHRoZSBXb3JsZCBBZnRlciBBdHRhaW5pbmcgdGhlIERhbzogYSBIaWdoZXItRGltZW5zaW9uYWwgUGVyc3BlY3RpdmUiPgogIDxtZXRhIG5hbWU9InR3aXR0ZXI6ZGVzY3JpcHRpb24iIGNvbnRlbnQ9IkZpcnN0LXBlcnNvbiBhbmQgdGhpcmQtcGVyc29uIHZpZXdzIGFjcm9zcyB0aGUgYm9keSYjMzk7cyB3b3JsZCwgc3RpbGxuZXNzLCBkcmVhbXMgYW5kIG91dC1vZi1ib2R5IHN0YXRlczsgYXR0YWluaW5nIHRoZSBEYW8gaXMgdGhlIGJpcnRoIG9mIHRoZSB0aGlyZC1wZXJzb24gcGVyc3BlY3RpdmUgaW4gdGhlIG1hdGVyaWFsIHdvcmxkLiI+CgoKPHNjcmlwdCB0eXBlPSJhcHBsaWNhdGlvbi9sZCtqc29uIj4KewogICJAY29udGV4dCI6ICJodHRwczovL3NjaGVtYS5vcmciLAogICJAdHlwZSI6ICJCcmVhZGNydW1iTGlzdCIsCiAgIml0ZW1MaXN0RWxlbWVudCI6IFsKICAgIHsKICAgICAgIkB0eXBlIjogIkxpc3RJdGVtIiwKICAgICAgInBvc2l0aW9uIjogIDEgLAogICAgICAibmFtZSI6ICJFeHBlcmllbmNlIiwKICAgICAgIml0ZW0iOiAiaHR0cHM6Ly93d3cuY2hvbmd5YW5namluZy5jb20vZXhwZXJpZW5jZS8iCiAgICB9LCAKICAgIHsKICAgICAgIkB0eXBlIjogIkxpc3RJdGVtIiwKICAgICAgInBvc2l0aW9uIjogIDIgLAogICAgICAibmFtZSI6ICJTZWVpbmcgdGhlIFdvcmxkIEFmdGVyIEF0dGFpbmluZyB0aGUgRGFvOiBhIEhpZ2hlci1EaW1lbnNpb25hbCBQZXJzcGVjdGl2ZSIsCiAgICAgICJpdGVtIjogImh0dHBzOi8vd3d3LmNob25neWFuZ2ppbmcuY29tLzIwMjUvMTEvMTgvc2VlaW5nLXRoZS13b3JsZC1hZnRlci1lbmxpZ2h0ZW5tZW50LXZpZXdpbmctcmVhbGl0eS1mcm9tLWEtaGlnaGVyLWRpbWVuc2lvbmFsLXBlcnNwZWN0aXZlLyIKICAgIH0KICBdCn0KPC9zY3JpcHQ+CjxzY3JpcHQgdHlwZT0iYXBwbGljYXRpb24vbGQranNvbiI+CnsKICAiQGNvbnRleHQiOiAiaHR0cHM6Ly9zY2hlbWEub3JnIiwKICAiQHR5cGUiOiAiQmxvZ1Bvc3RpbmciLAogICJoZWFkbGluZSI6ICJTZWVpbmcgdGhlIFdvcmxkIEFmdGVyIEF0dGFpbmluZyB0aGUgRGFvOiBhIEhpZ2hlci1EaW1lbnNpb25hbCBQZXJzcGVjdGl2ZSIsCiAgIm5hbWUiOiAiU2VlaW5nIHRoZSBXb3JsZCBBZnRlciBBdHRhaW5pbmcgdGhlIERhbzogYSBIaWdoZXItRGltZW5zaW9uYWwgUGVyc3BlY3RpdmUiLAogICJkZXNjcmlwdGlvbiI6ICJGaXJzdC1wZXJzb24gYW5kIHRoaXJkLXBlcnNvbiB2aWV3cyBhY3Jvc3MgdGhlIGJvZHkncyB3b3JsZCwgc3RpbGxuZXNzLCBkcmVhbXMgYW5kIG91dC1vZi1ib2R5IHN0YXRlczsgYXR0YWluaW5nIHRoZSBEYW8gaXMgdGhlIGJpcnRoIG9mIHRoZSB0aGlyZC1wZXJzb24gcGVyc3BlY3RpdmUgaW4gdGhlIG1hdGVyaWFsIHdvcmxkLiIsCiAgImtleXdvcmRzIjogWwogICAgCiAgXSwKICAiYXJ0aWNsZUJvZHkiOiAiRmlyc3QtcGVyc29uIHZpZXcgb2YgdGhlIGJvZHnigJlzIHdvcmxkOiB5b3VyIG93biBwaHlzaWNhbCBtYXRlcmlhbCB3b3JsZC4gQWxtb3N0IGV2ZXJ5b25lIGlzIGluIGl0LiBGcm9tIGhlcmUsIHNpdHRpbmcgaW4gc3RpbGxuZXNzIGNhbiBzaGlmdCB5b3UgaW50byB0aGUgZmlyc3QtIGFuZCB0aGlyZC1wZXJzb24gd29ybGRzIG9mIHN0aWxsbmVzcywgd2hpY2ggYXJlIGRpZmZlcmVudCBmcm9tIHRoZSBmaXJzdC0gYW5kIHRoaXJkLXBlcnNvbiB3b3JsZHMgb2YgYW4gb3V0LW9mLWJvZHkgZXhwZXJpZW5jZS5cblRoaXJkLXBlcnNvbiB2aWV3IG9mIHRoZSBib2R54oCZcyB3b3JsZDogbG9va2luZyBhdCB5b3VyIG93biB3b3JsZCBmcm9tIGEgaGlnaGVyIGRpbWVuc2lvbi4gQWZ0ZXIgYXR0YWluaW5nIHRoZSBEYW8gYW4gaW5uZXIgaGVhcnQgaXMgZ2VuZXJhdGVkLCB3aGljaCB5b3UgY291bGQgY2FsbCBhbm90aGVyLCBoaWdoZXIgbWUuIFdoYXQgaXMgYWN0dWFsbHkgdGhlcmUgbm93IGlzIGxpa2UgYSBnYW1lIHdvcmxkLlxuRmlyc3QtcGVyc29uIHdvcmxkIG9mIHN0aWxsbmVzczogdGhlIHVzdWFsIHdheSBvZiBwcmFjdGljZSBpcyB0byBlbnRlciBhIG5ldyB3b3JsZCB0aHJvdWdoIHNpdHRpbmc7IHRoZSBmaXJzdCBwZXJzb24gaXMgeW91IG1vdmluZyBhYm91dCBpbiB0aGF0IG5ldyB3b3JsZC5cblRoaXJkLXBlcnNvbiB3b3JsZCBvZiBzdGlsbG5lc3M6IHNvbWV0aW1lcyB0aGUgc3RpbGxuZXNzIGhvbGRzIG1vcmUgdGhhbiBvbmUgc3RhdGUgYXQgb25jZSDigJQgeW91IGFyZSBib3RoIHRoaXJkIHBlcnNvbiBhbmQgZmlyc3QgcGVyc29uLCBhbmQgeW91IGZlZWwgeW91IGNhbiBzZWUgeW91cnNlbGYuXG5GaXJzdC1wZXJzb24gd29ybGQgb2YgZHJlYW1zOiBvcmRpbmFyeSBwZW9wbGUgZHJlYW0gYW5kIHRoaW5rIHRoZXkgYXJlIGluIHRoZSBmaXJzdCBwZXJzb24sIGJ1dCB0aGV5IGFyZSByZWFsbHkgd2F0Y2hpbmcgdGhlIGRyZWFtLCBsb29raW5nIGF0IGl0LCBhbiBvYnNlcnZlciBpbiBhIHRoaXJkLXBlcnNvbiB3b3JsZC5cblRoaXJkLXBlcnNvbiB3b3JsZCBvZiBkcmVhbXM6IGF0IGEgY2VydGFpbiBsZXZlbCBvZiBwcmFjdGljZSB5b3Uga25vdyBpbnNpZGUgdGhlIGRyZWFtIHRoYXQgeW91IGFyZSBkcmVhbWluZywgYW5kIHlvdSBhcmUgYW4gb2JzZXJ2ZXIgd2F0Y2hpbmcgdGhlIGRyZWFtLlxuRmlyc3QtcGVyc29uIHdvcmxkIG9mIGxlYXZpbmcgdGhlIGJvZHk6IGEgc3RhZ2UgYW5kIGEgc3RlcCBpbiB0aGUgcHJhY3RpY2UuIEF0IGZpcnN0IHlvdSBjb250cm9sIHlvdXJzZWxmLCBmaXJzdCBwZXJzb24uXG5UaGlyZC1wZXJzb24gd29ybGQgb2YgbGVhdmluZyB0aGUgYm9keTogYXMgdGhlIHByYWN0aWNlIGRlZXBlbnMsIHlvdSB3YXRjaCB5b3Vyc2VsZiBsZWF2ZSB0aGUgYm9keSBmcm9tIHRoZSB0aGlyZCBwZXJzb24uXG5QdXQgc2ltcGx5LCB0aGUgdGhpcmQtcGVyc29uIHBlcnNwZWN0aXZlIGlzIGEgaGlnaGVyIGxldmVsIHRoYW4gdGhlIGZpcnN0LiBBdHRhaW5pbmcgdGhlIERhbyBpcyB0aGUgYmlydGggb2YgYSB0aGlyZC1wZXJzb24gcGVyc3BlY3RpdmUgaW5zaWRlIHRoZSBtYXRlcmlhbCB3b3JsZC5cblRvIHRpZSB0aGVzZSB3b3JsZHMgdG9nZXRoZXI6IHRoZSBpbXBvcnRhbnQgc3RlcHMgb2YgdGhlIHByYWN0aWNlIGFyZSBzdGlsbG5lc3MgYW5kIGxlYXZpbmcgdGhlIGJvZHksIGJvdGggdG8gZmVlbCBuZXcgd29ybGRzLiBXaGljaGV2ZXIgcGVyc3BlY3RpdmUgeW91IGFyZSBpbiwgaW4gc3RpbGxuZXNzIG9yIG91dCBvZiBib2R5LCBpdCBpcyBhIHN0ZXAgYW5kIGEgcHJvY2VzcywgYWxsIGFpbWVkIGF0IGF0dGFpbmluZyB0aGUgRGFvLlxuQXR0YWluaW5nIHRoZSBEYW8gZ2VuZXJhdGVzIHRoZSBpbm5lciBoZWFydCwgdGhlIGhpZ2hlciBtZS4gQWZ0ZXIgdGhhdCB5b3UgYXJlIG5vcm1hbGx5IHdhdGNoaW5nIHRoaXMgd29ybGQgZnJvbSB0aGUgdGhpcmQgcGVyc29uLiBUaGlzIHBoeXNpY2FsIHdvcmxkIGlzIG11Y2ggbGlrZSBhIGdhbWU7IHlvdXIgYm9keSBpcyB0aGUgY2hhcmFjdGVyIHlvdSBjb250cm9sLCBhbmQgeW91ciBoaWdoZXIgbWUgY2FuIHdhdGNoIGFuZCBwbGF5IHRoaXMgd29ybGQgZnJvbSBhIGhpZ2hlciBsZXZlbC5cbiIsCiAgIndvcmRDb3VudCIgOiAiMzY2IiwKICAiaW5MYW5ndWFnZSI6ICJlbiIsCiAgImRhdGVQdWJsaXNoZWQiOiAiMjAyNS0xMS0xOFQwMDowMDowMFoiLAogICJkYXRlTW9kaWZpZWQiOiAiMjAyNS0xMS0xOFQwMDowMDowMFoiLAogICJtYWluRW50aXR5T2ZQYWdlIjogewogICAgIkB0eXBlIjogIldlYlBhZ2UiLAogICAgIkBpZCI6ICJodHRwczovL3d3dy5jaG9uZ3lhbmdqaW5nLmNvbS8yMDI1LzExLzE4L3NlZWluZy10aGUtd29ybGQtYWZ0ZXItZW5saWdodGVubWVudC12aWV3aW5nLXJlYWxpdHktZnJvbS1hLWhpZ2hlci1kaW1lbnNpb25hbC1wZXJzcGVjdGl2ZS8iCiAgfSwKICAicHVibGlzaGVyIjogewogICAgIkB0eXBlIjogIk9yZ2FuaXphdGlvbiIsCiAgICAibmFtZSI6ICJDaG9uZyBZYW5nIEppbmciLAogICAgImxvZ28iOiB7CiAgICAgICJAdHlwZSI6ICJJbWFnZU9iamVjdCIsCiAgICAgICJ1cmwiOiAiaHR0cHM6Ly93d3cuY2hvbmd5YW5namluZy5jb20vZmF2aWNvbi5pY28iCiAgICB9CiAgfQp9Cjwvc2NyaXB0Pgo8L2hlYWQ+Cjxib2R5IGlkPSJ0b3AiPgogICAgPGhlYWRlciBjbGFzcz0iaGVhZGVyIj4KICAgIDxuYXYgY2xhc3M9ImhlYWRlci1uYXYiPgogICAgICAgIDxkaXYgY2xhc3M9ImxvZ28iPgogICAgICAgICAgICA8YSBocmVmPSIuLi8uLi8uLi8uLi8iIGFjY2Vzc2tleT0iaCIgdGl0bGU9IkNob25nIFlhbmcgSmluZyAoQWx0ICsgSCkiPkNob25nIFlhbmcgSmluZzwvYT4KICAgICAgICAgICAgPGRpdiBjbGFzcz0ibG9nby1zd2l0Y2hlcyI+CiAgICAgICAgICAgICAgICA8YnV0dG9uIGlkPSJ0aGVtZS10b2dnbGUiIGNsYXNzPSJ0aGVtZS10b2dnbGUiIGFjY2Vzc2tleT0idCIgdGl0bGU9IihBbHQgKyBUKSIgYXJpYS1sYWJlbD0iVG9nZ2xlIHRoZW1lIj4KICAgICAgICAgICAgICAgICAgICA8c3ZnIGNsYXNzPSJtb29uIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNyIgaGVpZ2h0PSIxNyIgdmlld0JveD0iMCAwIDI0IDI0IgogICAgICAgICAgICAgICAgICAgICAgICBmaWxsPSJub25lIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiCiAgICAgICAgICAgICAgICAgICAgICAgIHN0cm9rZS1saW5lam9pbj0icm91bmQiPgogICAgICAgICAgICAgICAgICAgICAgICA8cGF0aCBkPSJNMjEgMTIuNzlBOSA5IDAgMSAxIDExLjIxIDMgNyA3IDAgMCAwIDIxIDEyLjc5eiI+PC9wYXRoPgogICAgICAgICAgICAgICAgICAgIDwvc3ZnPgogICAgICAgICAgICAgICAgICAgIDxzdmcgY2xhc3M9InN1biIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB3aWR0aD0iMTciIGhlaWdodD0iMTciIHZpZXdCb3g9IjAgMCAyNCAyNCIKICAgICAgICAgICAgICAgICAgICAgICAgZmlsbD0ibm9uZSIgc3Ryb2tlPSJjdXJyZW50Q29sb3IiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogICAgICAgICAgICAgICAgICAgICAgICBzdHJva2UtbGluZWpvaW49InJvdW5kIj4KICAgICAgICAgICAgICAgICAgICAgICAgPGNpcmNsZSBjeD0iMTIiIGN5PSIxMiIgcj0iNSI+PC9jaXJjbGU+CiAgICAgICAgICAgICAgICAgICAgICAgIDxsaW5lIHgxPSIxMiIgeTE9IjEiIHgyPSIxMiIgeTI9IjMiPjwvbGluZT4KICAgICAgICAgICAgICAgICAgICAgICAgPGxpbmUgeDE9IjEyIiB5MT0iMjEiIHgyPSIxMiIgeTI9IjIzIj48L2xpbmU+CiAgICAgICAgICAgICAgICAgICAgICAgIDxsaW5lIHgxPSI0LjIyIiB5MT0iNC4yMiIgeDI9IjUuNjQiIHkyPSI1LjY0Ij48L2xpbmU+CiAgICAgICAgICAgICAgICAgICAgICAgIDxsaW5lIHgxPSIxOC4zNiIgeTE9IjE4LjM2IiB4Mj0iMTkuNzgiIHkyPSIxOS43OCI+PC9saW5lPgogICAgICAgICAgICAgICAgICAgICAgICA8bGluZSB4MT0iMSIgeTE9IjEyIiB4Mj0iMyIgeTI9IjEyIj48L2xpbmU+CiAgICAgICAgICAgICAgICAgICAgICAgIDxsaW5lIHgxPSIyMSIgeTE9IjEyIiB4Mj0iMjMiIHkyPSIxMiI+PC9saW5lPgogICAgICAgICAgICAgICAgICAgICAgICA8bGluZSB4MT0iNC4yMiIgeTE9IjE5Ljc4IiB4Mj0iNS42NCIgeTI9IjE4LjM2Ij48L2xpbmU+CiAgICAgICAgICAgICAgICAgICAgICAgIDxsaW5lIHgxPSIxOC4zNiIgeTE9IjUuNjQiIHgyPSIxOS43OCIgeTI9IjQuMjIiPjwvbGluZT4KICAgICAgICAgICAgICAgICAgICA8L3N2Zz4KICAgICAgICAgICAgICAgIDwvYnV0dG9uPgogICAgICAgICAgICA8L2Rpdj4KICAgICAgICA8L2Rpdj4KICAgICAgICA8dWwgaWQ9Im1lbnUiIGNsYXNzPSJtZW51Ij4KICAgICAgICAgICAgPGxpPgogICAgICAgICAgICAgICAgPGEgaHJlZj0iLi4vLi4vLi4vLi4vIiB0aXRsZT0iSG9tZSI+CiAgICAgICAgICAgICAgICAgICAgPHNwYW4+SG9tZTwvc3Bhbj4KICAgICAgICAgICAgICAgIDwvYT4KICAgICAgICAgICAgPC9saT4KICAgICAgICAgICAgPGxpPgogICAgICAgICAgICAgICAgPGEgaHJlZj0iLi4vLi4vLi4vLi4vZXhwZXJpZW5jZS8iIHRpdGxlPSJFeHBlcmllbmNlIj4KICAgICAgICAgICAgICAgICAgICA8c3Bhbj5FeHBlcmllbmNlPC9zcGFuPgogICAgICAgICAgICAgICAgPC9hPgogICAgICAgICAgICA8L2xpPgogICAgICAgICAgICA8bGk+CiAgICAgICAgICAgICAgICA8YSBocmVmPSIuLi8uLi8uLi8uLi9hYm91dC1tZS8iIHRpdGxlPSJBYm91dCI+CiAgICAgICAgICAgICAgICAgICAgPHNwYW4+QWJvdXQ8L3NwYW4+CiAgICAgICAgICAgICAgICA8L2E+CiAgICAgICAgICAgIDwvbGk+CiAgICAgICAgICAgIDxsaT4KICAgICAgICAgICAgICAgIDxhIGhyZWY9Ii4uLy4uLy4uLy4uL2NvbnRhY3QvIiB0aXRsZT0iQ29udGFjdCI+CiAgICAgICAgICAgICAgICAgICAgPHNwYW4+Q29udGFjdDwvc3Bhbj4KICAgICAgICAgICAgICAgIDwvYT4KICAgICAgICAgICAgPC9saT4KICAgICAgICAgICAgPGxpPgogICAgICAgICAgICAgICAgPGEgaHJlZj0iLi4vLi4vLi4vLi4vc2VhcmNoLyIgdGl0bGU9IlNlYXJjaCAoQWx0ICYjNDM7IC8pIiBhY2Nlc3NrZXk9Lz4KICAgICAgICAgICAgICAgICAgICA8c3Bhbj5TZWFyY2g8L3NwYW4+CiAgICAgICAgICAgICAgICA8L2E+CiAgICAgICAgICAgIDwvbGk+CiAgICAgICAgPC91bD4KICAgIDwvbmF2Pgo8L2hlYWRlcj4KPG1haW4gY2xhc3M9Im1haW4iPgoKPGFydGljbGUgY2xhc3M9InBvc3Qtc2luZ2xlIj4KICA8aGVhZGVyIGNsYXNzPSJwb3N0LWhlYWRlciI+CiAgICA8bmF2IGNsYXNzPSJicmVhZGNydW1icyIgcm9sZT0ibmF2aWdhdGlvbiIgYXJpYS1sYWJlbD0iQnJlYWRjcnVtYiI+CiAgICAgICAgICAgIDxhIGhyZWY9Ii4uLy4uLy4uLy4uLyI+SG9tZTwvYT4KICAgICAgICAgICAgPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJjdXJyZW50Q29sb3IiIHN0cm9rZS13aWR0aD0iMiIKICAgICAgICAgICAgICAgIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgY2xhc3M9ImZlYXRoZXIgZmVhdGhlci1jaGV2cm9uLXJpZ2h0Ij4KICAgICAgICAgICAgICAgIDxwb2x5bGluZSBwb2ludHM9IjkgMTggMTUgMTIgOSA2Ij48L3BvbHlsaW5lPgogICAgICAgICAgICA8L3N2Zz4KICAgICAgICAgICAgPGEgaHJlZj0iLi4vLi4vLi4vLi4vZXhwZXJpZW5jZS8iPkV4cGVyaWVuY2U8L2E+CiAgICA8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIyIgogICAgICAgIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgY2xhc3M9ImZlYXRoZXIgZmVhdGhlci1jaGV2cm9uLXJpZ2h0Ij4KICAgICAgICA8cG9seWxpbmUgcG9pbnRzPSI5IDE4IDE1IDEyIDkgNiI+PC9wb2x5bGluZT4KICAgIDwvc3ZnPgo8L25hdj4KICAgIDxoMSBjbGFzcz0icG9zdC10aXRsZSBlbnRyeS1oaW50LXBhcmVudCI+CiAgICAgIFNlZWluZyB0aGUgV29ybGQgQWZ0ZXIgQXR0YWluaW5nIHRoZSBEYW86IGEgSGlnaGVyLURpbWVuc2lvbmFsIFBlcnNwZWN0aXZlCiAgICA8L2gxPgogICAgPGRpdiBjbGFzcz0icG9zdC1kZXNjcmlwdGlvbiI+CiAgICAgIEZpcnN0LXBlcnNvbiBhbmQgdGhpcmQtcGVyc29uIHZpZXdzIGFjcm9zcyB0aGUgYm9keSYjMzk7cyB3b3JsZCwgc3RpbGxuZXNzLCBkcmVhbXMgYW5kIG91dC1vZi1ib2R5IHN0YXRlczsgYXR0YWluaW5nIHRoZSBEYW8gaXMgdGhlIGJpcnRoIG9mIHRoZSB0aGlyZC1wZXJzb24gcGVyc3BlY3RpdmUgaW4gdGhlIG1hdGVyaWFsIHdvcmxkLgogICAgPC9kaXY+CiAgICA8ZGl2IGNsYXNzPSJwb3N0LW1ldGEiPgoKPHNwYW4gdGl0bGU9JzIwMjUtMTEtMThUMDA6MDA6MDArMDA6MDAnPk5vdmVtYmVyIDE4LCAyMDI1PC9zcGFuPiZuYnNwO8K3Jm5ic3A7PHNwYW4+MiBtaW48L3NwYW4+Jm5ic3A7wrcmbmJzcDs8c3Bhbj4zNjYgd29yZHM8L3NwYW4+Cgo8L2Rpdj4KICA8L2hlYWRlcj4gCgogIDxkaXYgY2xhc3M9InBvc3QtY29udGVudCBtZC1jb250ZW50Ij48cD5GaXJzdC1wZXJzb24gdmlldyBvZiB0aGUgYm9keSZyc3F1bztzIHdvcmxkOiB5b3VyIG93biBwaHlzaWNhbCBtYXRlcmlhbCB3b3JsZC4gQWxtb3N0IGV2ZXJ5b25lIGlzIGluIGl0LiBGcm9tIGhlcmUsIHNpdHRpbmcgaW4gc3RpbGxuZXNzIGNhbiBzaGlmdCB5b3UgaW50byB0aGUgZmlyc3QtIGFuZCB0aGlyZC1wZXJzb24gd29ybGRzIG9mIHN0aWxsbmVzcywgd2hpY2ggYXJlIGRpZmZlcmVudCBmcm9tIHRoZSBmaXJzdC0gYW5kIHRoaXJkLXBlcnNvbiB3b3JsZHMgb2YgYW4gb3V0LW9mLWJvZHkgZXhwZXJpZW5jZS48L3A+CjxwPlRoaXJkLXBlcnNvbiB2aWV3IG9mIHRoZSBib2R5JnJzcXVvO3Mgd29ybGQ6IGxvb2tpbmcgYXQgeW91ciBvd24gd29ybGQgZnJvbSBhIGhpZ2hlciBkaW1lbnNpb24uIEFmdGVyIGF0dGFpbmluZyB0aGUgRGFvIGFuIGlubmVyIGhlYXJ0IGlzIGdlbmVyYXRlZCwgd2hpY2ggeW91IGNvdWxkIGNhbGwgYW5vdGhlciwgaGlnaGVyIG1lLiBXaGF0IGlzIGFjdHVhbGx5IHRoZXJlIG5vdyBpcyBsaWtlIGEgZ2FtZSB3b3JsZC48L3A+CjxwPkZpcnN0LXBlcnNvbiB3b3JsZCBvZiBzdGlsbG5lc3M6IHRoZSB1c3VhbCB3YXkgb2YgcHJhY3RpY2UgaXMgdG8gZW50ZXIgYSBuZXcgd29ybGQgdGhyb3VnaCBzaXR0aW5nOyB0aGUgZmlyc3QgcGVyc29uIGlzIHlvdSBtb3ZpbmcgYWJvdXQgaW4gdGhhdCBuZXcgd29ybGQuPC9wPgo8cD5UaGlyZC1wZXJzb24gd29ybGQgb2Ygc3RpbGxuZXNzOiBzb21ldGltZXMgdGhlIHN0aWxsbmVzcyBob2xkcyBtb3JlIHRoYW4gb25lIHN0YXRlIGF0IG9uY2Ug4oCUIHlvdSBhcmUgYm90aCB0aGlyZCBwZXJzb24gYW5kIGZpcnN0IHBlcnNvbiwgYW5kIHlvdSBmZWVsIHlvdSBjYW4gc2VlIHlvdXJzZWxmLjwvcD4KPHA+Rmlyc3QtcGVyc29uIHdvcmxkIG9mIGRyZWFtczogb3JkaW5hcnkgcGVvcGxlIGRyZWFtIGFuZCB0aGluayB0aGV5IGFyZSBpbiB0aGUgZmlyc3QgcGVyc29uLCBidXQgdGhleSBhcmUgcmVhbGx5IHdhdGNoaW5nIHRoZSBkcmVhbSwgbG9va2luZyBhdCBpdCwgYW4gb2JzZXJ2ZXIgaW4gYSB0aGlyZC1wZXJzb24gd29ybGQuPC9wPgo8cD5UaGlyZC1wZXJzb24gd29ybGQgb2YgZHJlYW1zOiBhdCBhIGNlcnRhaW4gbGV2ZWwgb2YgcHJhY3RpY2UgeW91IGtub3cgaW5zaWRlIHRoZSBkcmVhbSB0aGF0IHlvdSBhcmUgZHJlYW1pbmcsIGFuZCB5b3UgYXJlIGFuIG9ic2VydmVyIHdhdGNoaW5nIHRoZSBkcmVhbS48L3A+CjxwPkZpcnN0LXBlcnNvbiB3b3JsZCBvZiBsZWF2aW5nIHRoZSBib2R5OiBhIHN0YWdlIGFuZCBhIHN0ZXAgaW4gdGhlIHByYWN0aWNlLiBBdCBmaXJzdCB5b3UgY29udHJvbCB5b3Vyc2VsZiwgZmlyc3QgcGVyc29uLjwvcD4KPHA+VGhpcmQtcGVyc29uIHdvcmxkIG9mIGxlYXZpbmcgdGhlIGJvZHk6IGFzIHRoZSBwcmFjdGljZSBkZWVwZW5zLCB5b3Ugd2F0Y2ggeW91cnNlbGYgbGVhdmUgdGhlIGJvZHkgZnJvbSB0aGUgdGhpcmQgcGVyc29uLjwvcD4KPHA+UHV0IHNpbXBseSwgdGhlIHRoaXJkLXBlcnNvbiBwZXJzcGVjdGl2ZSBpcyBhIGhpZ2hlciBsZXZlbCB0aGFuIHRoZSBmaXJzdC4gQXR0YWluaW5nIHRoZSBEYW8gaXMgdGhlIGJpcnRoIG9mIGEgdGhpcmQtcGVyc29uIHBlcnNwZWN0aXZlIGluc2lkZSB0aGUgbWF0ZXJpYWwgd29ybGQuPC9wPgo8cD5UbyB0aWUgdGhlc2Ugd29ybGRzIHRvZ2V0aGVyOiB0aGUgaW1wb3J0YW50IHN0ZXBzIG9mIHRoZSBwcmFjdGljZSBhcmUgc3RpbGxuZXNzIGFuZCBsZWF2aW5nIHRoZSBib2R5LCBib3RoIHRvIGZlZWwgbmV3IHdvcmxkcy4gV2hpY2hldmVyIHBlcnNwZWN0aXZlIHlvdSBhcmUgaW4sIGluIHN0aWxsbmVzcyBvciBvdXQgb2YgYm9keSwgaXQgaXMgYSBzdGVwIGFuZCBhIHByb2Nlc3MsIGFsbCBhaW1lZCBhdCBhdHRhaW5pbmcgdGhlIERhby48L3A+CjxwPkF0dGFpbmluZyB0aGUgRGFvIGdlbmVyYXRlcyB0aGUgaW5uZXIgaGVhcnQsIHRoZSBoaWdoZXIgbWUuIEFmdGVyIHRoYXQgeW91IGFyZSBub3JtYWxseSB3YXRjaGluZyB0aGlzIHdvcmxkIGZyb20gdGhlIHRoaXJkIHBlcnNvbi4gVGhpcyBwaHlzaWNhbCB3b3JsZCBpcyBtdWNoIGxpa2UgYSBnYW1lOyB5b3VyIGJvZHkgaXMgdGhlIGNoYXJhY3RlciB5b3UgY29udHJvbCwgYW5kIHlvdXIgaGlnaGVyIG1lIGNhbiB3YXRjaCBhbmQgcGxheSB0aGlzIHdvcmxkIGZyb20gYSBoaWdoZXIgbGV2ZWwuPC9wPgoKCiAgPC9kaXY+CgogIDxmb290ZXIgY2xhc3M9InBvc3QtZm9vdGVyIj4KICAgIDx1bCBjbGFzcz0icG9zdC10YWdzIj4KICAgIDwvdWw+CiAgPC9mb290ZXI+CjwvYXJ0aWNsZT4KICAgIDwvbWFpbj4KICAgIAo8Zm9vdGVyIGNsYXNzPSJmb290ZXIiPgogICAgICAgIDxzcGFuPkNob25nIFlhbmcgSmluZzwvc3Bhbj4gwrcgCgogICAgCiAgICAKICAgIDxzcGFuPgogICAgICAgIFBvd2VyZWQgYnkKICAgICAgICA8YSBocmVmPSJodHRwczovL2dvaHVnby5pby8/dXRtX3NvdXJjZT1wYXBlcm1vZCIgcmVsPSJub29wZW5lciIgdGFyZ2V0PSJfYmxhbmsiPkh1Z288L2E+ICYKICAgICAgICA8YSBocmVmPSJodHRwczovL2dpdGh1Yi5jb20vYWRpdHlhdGVsYW5nZS9odWdvLVBhcGVyTW9kLyIgcmVsPSJub29wZW5lciIgdGFyZ2V0PSJfYmxhbmsiPlBhcGVyTW9kPC9hPgogICAgPC9zcGFuPgo8L2Zvb3Rlcj4KPGEgaHJlZj0iI3RvcCIgaWQ9InRvcC1saW5rIiBjbGFzcz0idG9wLWxpbmsgaGlkZGVuIiBhcmlhLWxhYmVsPSJnbyB0byB0b3AiIHRpdGxlPSJHbyB0byBUb3AgKEFsdCArIEcpIiBhY2Nlc3NrZXk9ImciPgogICAgPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJjdXJyZW50Q29sb3IiIHN0cm9rZS13aWR0aD0iMiIKICAgICAgICBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIGNsYXNzPSJmZWF0aGVyIGZlYXRoZXItY2hldnJvbnMtdXAiPgogICAgICAgIDxwb2x5bGluZSBwb2ludHM9IjE3IDExIDEyIDYgNyAxMSI+PC9wb2x5bGluZT4KICAgICAgICA8cG9seWxpbmUgcG9pbnRzPSIxNyAxOCAxMiAxMyA3IDE4Ij48L3BvbHlsaW5lPgogICAgPC9zdmc+CjwvYT4KCjxzY3JpcHQ+CiAgICBsZXQgbWVudSA9IGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCdtZW51Jyk7CiAgICBpZiAobWVudSkgewogICAgICAgIAogICAgICAgIGNvbnN0IHNjcm9sbFBvc2l0aW9uID0gbG9jYWxTdG9yYWdlLmdldEl0ZW0oIm1lbnUtc2Nyb2xsLXBvc2l0aW9uIik7CiAgICAgICAgaWYgKHNjcm9sbFBvc2l0aW9uKSB7CiAgICAgICAgICAgIG1lbnUuc2Nyb2xsTGVmdCA9IHBhcnNlSW50KHNjcm9sbFBvc2l0aW9uLCAxMCk7CiAgICAgICAgfQogICAgICAgIAogICAgICAgIAogICAgICAgIGxldCBtZW51U2Nyb2xsVGltZW91dDsKICAgICAgICBtZW51LmFkZEV2ZW50TGlzdGVuZXIoInNjcm9sbCIsIGZ1bmN0aW9uICgpIHsKICAgICAgICAgICAgY2xlYXJUaW1lb3V0KG1lbnVTY3JvbGxUaW1lb3V0KTsKICAgICAgICAgICAgbWVudVNjcm9sbFRpbWVvdXQgPSBzZXRUaW1lb3V0KGZ1bmN0aW9uICgpIHsKICAgICAgICAgICAgICAgIGxvY2FsU3RvcmFnZS5zZXRJdGVtKCJtZW51LXNjcm9sbC1wb3NpdGlvbiIsIG1lbnUuc2Nyb2xsTGVmdCk7CiAgICAgICAgICAgIH0sIDE1MCk7CiAgICAgICAgfSwgeyBwYXNzaXZlOiB0cnVlIH0pOwogICAgfQoKICAgIGRvY3VtZW50LnF1ZXJ5U2VsZWN0b3JBbGwoJ2FbaHJlZl49IiMiXScpLmZvckVhY2goYW5jaG9yID0+IHsKICAgICAgICBhbmNob3IuYWRkRXZlbnRMaXN0ZW5lcigiY2xpY2siLCBmdW5jdGlvbiAoZSkgewogICAgICAgICAgICBlLnByZXZlbnREZWZhdWx0KCk7CiAgICAgICAgICAgIHZhciBpZCA9IHRoaXMuZ2V0QXR0cmlidXRlKCJocmVmIikuc3Vic3RyKDEpOwogICAgICAgICAgICBjb25zdCB0YXJnZXQgPSBkb2N1bWVudC5xdWVyeVNlbGVjdG9yKGBbaWQ9JyR7ZGVjb2RlVVJJQ29tcG9uZW50KGlkKX0nXWApOwogICAgICAgICAgICBpZiAoIXdpbmRvdy5tYXRjaE1lZGlhKCcocHJlZmVycy1yZWR1Y2VkLW1vdGlvbjogcmVkdWNlKScpLm1hdGNoZXMpIHsKICAgICAgICAgICAgICAgIHRhcmdldC5zY3JvbGxJbnRvVmlldyh7CiAgICAgICAgICAgICAgICAgICAgYmVoYXZpb3I6ICJzbW9vdGgiCiAgICAgICAgICAgICAgICB9KTsKICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgIHRhcmdldC5zY3JvbGxJbnRvVmlldygpOwogICAgICAgICAgICB9CiAgICAgICAgICAgIAogICAgICAgICAgICAKICAgICAgICAgICAgaWYgKHRhcmdldC50YWJJbmRleCA8IDAgJiYgIXRhcmdldC5oYXNBdHRyaWJ1dGUoInRhYmluZGV4IikpIHsKICAgICAgICAgICAgICAgIHRhcmdldC5zZXRBdHRyaWJ1dGUoInRhYmluZGV4IiwgIi0xIik7CiAgICAgICAgICAgIH0KICAgICAgICAgICAgdGFyZ2V0LmZvY3VzKHsgcHJldmVudFNjcm9sbDogdHJ1ZSB9KTsKICAgICAgICAgICAgaWYgKGlkID09PSAidG9wIikgewogICAgICAgICAgICAgICAgaGlzdG9yeS5yZXBsYWNlU3RhdGUobnVsbCwgbnVsbCwgIiAiKTsKICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgIGhpc3RvcnkucHVzaFN0YXRlKG51bGwsIG51bGwsIGAjJHtpZH1gKTsKICAgICAgICAgICAgfQogICAgICAgIH0pOwogICAgfSk7Cgo8L3NjcmlwdD4KPHNjcmlwdD4KICAgIHZhciB0b3BsaW5rID0gZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoInRvcC1saW5rIik7CiAgICB2YXIgc2Nyb2xsVGlja2luZyA9IGZhbHNlOwogICAgCiAgICB3aW5kb3cuYWRkRXZlbnRMaXN0ZW5lcigic2Nyb2xsIiwgZnVuY3Rpb24gKCkgewogICAgICAgIGlmIChzY3JvbGxUaWNraW5nKSB7CiAgICAgICAgICAgIHJldHVybjsKICAgICAgICB9CiAgICAgICAgc2Nyb2xsVGlja2luZyA9IHRydWU7CiAgICAgICAgcmVxdWVzdEFuaW1hdGlvbkZyYW1lKGZ1bmN0aW9uICgpIHsKICAgICAgICAgICAgY29uc3Qgc2Nyb2xsVGhyZXNob2xkID0gd2luZG93LmlubmVySGVpZ2h0OwogICAgICAgICAgICBjb25zdCBzaG93biA9IGRvY3VtZW50LmJvZHkuc2Nyb2xsVG9wID4gc2Nyb2xsVGhyZXNob2xkIHx8IGRvY3VtZW50LmRvY3VtZW50RWxlbWVudC5zY3JvbGxUb3AgPiBzY3JvbGxUaHJlc2hvbGQ7CiAgICAgICAgICAgIHRvcGxpbmsuY2xhc3NMaXN0LnRvZ2dsZSgiaGlkZGVuIiwgIXNob3duKTsKICAgICAgICAgICAgc2Nyb2xsVGlja2luZyA9IGZhbHNlOwogICAgICAgIH0pOwogICAgfSwgeyBwYXNzaXZlOiB0cnVlIH0pOwoKPC9zY3JpcHQ+CjxzY3JpcHQ+CiAgICBkb2N1bWVudC5nZXRFbGVtZW50QnlJZCgidGhlbWUtdG9nZ2xlIikuYWRkRXZlbnRMaXN0ZW5lcigiY2xpY2siLCAoKSA9PiB7CiAgICAgICAgY29uc3QgaHRtbCA9IGRvY3VtZW50LnF1ZXJ5U2VsZWN0b3IoImh0bWwiKTsKICAgICAgICBpZiAoaHRtbC5kYXRhc2V0LnRoZW1lID09PSAiZGFyayIpIHsKICAgICAgICAgICAgaHRtbC5kYXRhc2V0LnRoZW1lID0gJ2xpZ2h0JzsKICAgICAgICAgICAgbG9jYWxTdG9yYWdlLnNldEl0ZW0oInByZWYtdGhlbWUiLCAnbGlnaHQnKTsKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBodG1sLmRhdGFzZXQudGhlbWUgPSAnZGFyayc7CiAgICAgICAgICAgIGxvY2FsU3RvcmFnZS5zZXRJdGVtKCJwcmVmLXRoZW1lIiwgJ2RhcmsnKTsKICAgICAgICB9CiAgICB9KQoKPC9zY3JpcHQ+CjwvYm9keT4KCjwvaHRtbD4K
+<!DOCTYPE html>
+<html lang="en" dir="auto" data-theme="auto">
+
+<head><meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<meta name="robots" content="index, follow">
+<title>Seeing the World After Attaining the Dao: a Higher-Dimensional Perspective | Chong Yang Jing</title>
+<meta name="keywords" content="">
+<meta name="description" content="First-person and third-person views across the body&#39;s world, stillness, dreams and out-of-body states; attaining the Dao is the birth of the third-person perspective in the material world.">
+<meta name="author" content="">
+<link rel="canonical" href="https://www.chongyangjing.com/2025/11/18/seeing-the-world-after-enlightenment-viewing-reality-from-a-higher-dimensional-perspective/">
+<link crossorigin="anonymous" href="../../../../assets/css/stylesheet.95ae6e9689bd0037456375629f411acbf8ed76e0e9a7599900ad281f9526dee6.css" integrity="sha256-la5ulom9ADdFY3Vin0Eay/jtduDpp1mZAK0oH5Um3uY=" rel="preload stylesheet" as="style">
+<link rel="icon" href="https://www.chongyangjing.com/favicon.ico">
+<link rel="icon" type="image/png" sizes="16x16" href="https://www.chongyangjing.com/favicon-16x16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="https://www.chongyangjing.com/favicon-32x32.png">
+<link rel="apple-touch-icon" href="https://www.chongyangjing.com/apple-touch-icon.png">
+<link rel="mask-icon" href="https://www.chongyangjing.com/safari-pinned-tab.svg">
+<meta name="theme-color" content="#2e2e33">
+<meta name="msapplication-TileColor" content="#2e2e33">
+<link rel="alternate" hreflang="en" href="https://www.chongyangjing.com/2025/11/18/seeing-the-world-after-enlightenment-viewing-reality-from-a-higher-dimensional-perspective/">
+<noscript>
+    <style>
+        #theme-toggle,
+        .top-link {
+            display: none;
+        }
+
+    </style>
+    <style>
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --theme: rgb(29, 30, 32);
+                --entry: rgb(46, 46, 51);
+                --primary: rgb(218, 218, 219);
+                --secondary: rgb(155, 156, 157);
+                --tertiary: rgb(65, 66, 68);
+                --content: rgb(196, 196, 197);
+                --code-block-bg: rgb(46, 46, 51);
+                --code-bg: rgb(55, 56, 62);
+                --border: rgb(51, 51, 51);
+                color-scheme: dark;
+            }
+
+            .list {
+                background: var(--theme);
+            }
+
+            .toc {
+                background: var(--entry);
+            }
+        }
+
+    </style>
+</noscript>
+<script>
+    if (localStorage.getItem("pref-theme") === "dark") {
+        document.querySelector("html").dataset.theme = 'dark';
+    } else if (localStorage.getItem("pref-theme") === "light") {
+       document.querySelector("html").dataset.theme = 'light';
+    } else if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
+        document.querySelector("html").dataset.theme = 'dark';
+    } else {
+        document.querySelector("html").dataset.theme = 'light';
+    }
+
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-W6J5EQTJPF"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-W6J5EQTJPF');
+</script>
+<meta property="og:url" content="https://www.chongyangjing.com/2025/11/18/seeing-the-world-after-enlightenment-viewing-reality-from-a-higher-dimensional-perspective/">
+  <meta property="og:site_name" content="Chong Yang Jing">
+  <meta property="og:title" content="Seeing the World After Attaining the Dao: a Higher-Dimensional Perspective">
+  <meta property="og:description" content="First-person and third-person views across the body&#39;s world, stillness, dreams and out-of-body states; attaining the Dao is the birth of the third-person perspective in the material world.">
+  <meta property="og:locale" content="en">
+  <meta property="og:type" content="article">
+    <meta property="article:section" content="experience">
+    <meta property="article:published_time" content="2025-11-18T00:00:00+00:00">
+    <meta property="article:modified_time" content="2025-11-18T00:00:00+00:00">
+
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Seeing the World After Attaining the Dao: a Higher-Dimensional Perspective">
+  <meta name="twitter:description" content="First-person and third-person views across the body&#39;s world, stillness, dreams and out-of-body states; attaining the Dao is the birth of the third-person perspective in the material world.">
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position":  1 ,
+      "name": "Experience",
+      "item": "https://www.chongyangjing.com/experience/"
+    }, 
+    {
+      "@type": "ListItem",
+      "position":  2 ,
+      "name": "Seeing the World After Attaining the Dao: a Higher-Dimensional Perspective",
+      "item": "https://www.chongyangjing.com/2025/11/18/seeing-the-world-after-enlightenment-viewing-reality-from-a-higher-dimensional-perspective/"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Seeing the World After Attaining the Dao: a Higher-Dimensional Perspective",
+  "name": "Seeing the World After Attaining the Dao: a Higher-Dimensional Perspective",
+  "description": "First-person and third-person views across the body's world, stillness, dreams and out-of-body states; attaining the Dao is the birth of the third-person perspective in the material world.",
+  "keywords": [
+    
+  ],
+  "articleBody": "First-person view of the body’s world: your own physical material world. Almost everyone is in it. From here, sitting in stillness can shift you into the first- and third-person worlds of stillness, which are different from the first- and third-person worlds of an out-of-body experience.\nThird-person view of the body’s world: looking at your own world from a higher dimension. After attaining the Dao an inner heart is generated, which you could call another, higher me. What is actually there now is like a game world.\nFirst-person world of stillness: the usual way of practice is to enter a new world through sitting; the first person is you moving about in that new world.\nThird-person world of stillness: sometimes the stillness holds more than one state at once — you are both third person and first person, and you feel you can see yourself.\nFirst-person world of dreams: ordinary people dream and think they are in the first person, but they are really watching the dream, looking at it, an observer in a third-person world.\nThird-person world of dreams: at a certain level of practice you know inside the dream that you are dreaming, and you are an observer watching the dream.\nFirst-person world of leaving the body: a stage and a step in the practice. At first you control yourself, first person.\nThird-person world of leaving the body: as the practice deepens, you watch yourself leave the body from the third person.\nPut simply, the third-person perspective is a higher level than the first. Attaining the Dao is the birth of a third-person perspective inside the material world.\nTo tie these worlds together: the important steps of the practice are stillness and leaving the body, both to feel new worlds. Whichever perspective you are in, in stillness or out of body, it is a step and a process, all aimed at attaining the Dao.\nAttaining the Dao generates the inner heart, the higher me. After that you are normally watching this world from the third person. This physical world is much like a game; your body is the character you control, and your higher me can watch and play this world from a higher level.\n",
+  "wordCount" : "366",
+  "inLanguage": "en",
+  "datePublished": "2025-11-18T00:00:00Z",
+  "dateModified": "2025-11-18T00:00:00Z",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://www.chongyangjing.com/2025/11/18/seeing-the-world-after-enlightenment-viewing-reality-from-a-higher-dimensional-perspective/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Chong Yang Jing",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.chongyangjing.com/favicon.ico"
+    }
+  }
+}
+</script>
+</head>
+<body id="top">
+    <header class="header">
+    <nav class="header-nav">
+        <div class="logo">
+            <a href="../../../../" accesskey="h" title="Chong Yang Jing (Alt + H)">Chong Yang Jing</a>
+            <div class="logo-switches">
+                <button id="theme-toggle" class="theme-toggle" accesskey="t" title="(Alt + T)" aria-label="Toggle theme">
+                    <svg class="moon" xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                    </svg>
+                    <svg class="sun" xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="5"></circle>
+                        <line x1="12" y1="1" x2="12" y2="3"></line>
+                        <line x1="12" y1="21" x2="12" y2="23"></line>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                        <line x1="1" y1="12" x2="3" y2="12"></line>
+                        <line x1="21" y1="12" x2="23" y2="12"></line>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                    </svg>
+                </button>
+            </div>
+        </div>
+        <ul id="menu" class="menu">
+            <li>
+                <a href="../../../../" title="Home">
+                    <span>Home</span>
+                </a>
+            </li>
+            <li>
+                <a href="../../../../experience/" title="Experience">
+                    <span>Experience</span>
+                </a>
+            </li>
+            <li>
+                <a href="../../../../about-me/" title="About">
+                    <span>About</span>
+                </a>
+            </li>
+            <li>
+                <a href="../../../../contact/" title="Contact">
+                    <span>Contact</span>
+                </a>
+            </li>
+            <li>
+                <a href="../../../../search/" title="Search (Alt &#43; /)" accesskey=/>
+                    <span>Search</span>
+                </a>
+            </li>
+        </ul>
+    </nav>
+</header>
+<main class="main">
+
+<article class="post-single">
+  <header class="post-header">
+    <nav class="breadcrumbs" role="navigation" aria-label="Breadcrumb">
+            <a href="../../../../">Home</a>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" class="feather feather-chevron-right">
+                <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+            <a href="../../../../experience/">Experience</a>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+        stroke-linecap="round" stroke-linejoin="round" class="feather feather-chevron-right">
+        <polyline points="9 18 15 12 9 6"></polyline>
+    </svg>
+</nav>
+    <h1 class="post-title entry-hint-parent">
+      Seeing the World After Attaining the Dao: a Higher-Dimensional Perspective
+    </h1>
+    <div class="post-description">
+      First-person and third-person views across the body&#39;s world, stillness, dreams and out-of-body states; attaining the Dao is the birth of the third-person perspective in the material world.
+    </div>
+    <div class="post-meta">
+
+<span title='2025-11-18T00:00:00+00:00'>November 18, 2025</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>366 words</span>
+
+</div>
+  </header> 
+
+  <div class="post-content md-content"><p>First-person view of the body&rsquo;s world: your own physical material world. Almost everyone is in it. From here, sitting in stillness can shift you into the first- and third-person worlds of stillness, which are different from the first- and third-person worlds of an out-of-body experience.</p>
+<p>Third-person view of the body&rsquo;s world: looking at your own world from a higher dimension. After attaining the Dao an inner heart is generated, which you could call another, higher me. What is actually there now is like a game world.</p>
+<p>First-person world of stillness: the usual way of practice is to enter a new world through sitting; the first person is you moving about in that new world.</p>
+<p>Third-person world of stillness: sometimes the stillness holds more than one state at once — you are both third person and first person, and you feel you can see yourself.</p>
+<p>First-person world of dreams: ordinary people dream and think they are in the first person, but they are really watching the dream, looking at it, an observer in a third-person world.</p>
+<p>Third-person world of dreams: at a certain level of practice you know inside the dream that you are dreaming, and you are an observer watching the dream.</p>
+<p>First-person world of leaving the body: a stage and a step in the practice. At first you control yourself, first person.</p>
+<p>Third-person world of leaving the body: as the practice deepens, you watch yourself leave the body from the third person.</p>
+<p>Put simply, the third-person perspective is a higher level than the first. Attaining the Dao is the birth of a third-person perspective inside the material world.</p>
+<p>To tie these worlds together: the important steps of the practice are stillness and leaving the body, both to feel new worlds. Whichever perspective you are in, in stillness or out of body, it is a step and a process, all aimed at attaining the Dao.</p>
+<p>Attaining the Dao generates the inner heart, the higher me. After that you are normally watching this world from the third person. This physical world is much like a game; your body is the character you control, and your higher me can watch and play this world from a higher level.</p>
+
+
+  </div>
+
+  <footer class="post-footer">
+    <ul class="post-tags">
+    </ul>
+  </footer>
+</article>
+    </main>
+    
+<footer class="footer">
+        <span>Chong Yang Jing</span> · 
+
+    
+    
+    <span>
+        Powered by
+        <a href="https://gohugo.io/?utm_source=papermod" rel="noopener" target="_blank">Hugo</a> &
+        <a href="https://github.com/adityatelange/hugo-PaperMod/" rel="noopener" target="_blank">PaperMod</a>
+    </span>
+</footer>
+<a href="#top" id="top-link" class="top-link hidden" aria-label="go to top" title="Go to Top (Alt + G)" accesskey="g">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+        stroke-linecap="round" stroke-linejoin="round" class="feather feather-chevrons-up">
+        <polyline points="17 11 12 6 7 11"></polyline>
+        <polyline points="17 18 12 13 7 18"></polyline>
+    </svg>
+</a>
+
+<script>
+    let menu = document.getElementById('menu');
+    if (menu) {
+        
+        const scrollPosition = localStorage.getItem("menu-scroll-position");
+        if (scrollPosition) {
+            menu.scrollLeft = parseInt(scrollPosition, 10);
+        }
+        
+        
+        let menuScrollTimeout;
+        menu.addEventListener("scroll", function () {
+            clearTimeout(menuScrollTimeout);
+            menuScrollTimeout = setTimeout(function () {
+                localStorage.setItem("menu-scroll-position", menu.scrollLeft);
+            }, 150);
+        }, { passive: true });
+    }
+
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener("click", function (e) {
+            e.preventDefault();
+            var id = this.getAttribute("href").substr(1);
+            const target = document.querySelector(`[id='${decodeURIComponent(id)}']`);
+            if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+                target.scrollIntoView({
+                    behavior: "smooth"
+                });
+            } else {
+                target.scrollIntoView();
+            }
+            
+            
+            if (target.tabIndex < 0 && !target.hasAttribute("tabindex")) {
+                target.setAttribute("tabindex", "-1");
+            }
+            target.focus({ preventScroll: true });
+            if (id === "top") {
+                history.replaceState(null, null, " ");
+            } else {
+                history.pushState(null, null, `#${id}`);
+            }
+        });
+    });
+
+</script>
+<script>
+    var toplink = document.getElementById("top-link");
+    var scrollTicking = false;
+    
+    window.addEventListener("scroll", function () {
+        if (scrollTicking) {
+            return;
+        }
+        scrollTicking = true;
+        requestAnimationFrame(function () {
+            const scrollThreshold = window.innerHeight;
+            const shown = document.body.scrollTop > scrollThreshold || document.documentElement.scrollTop > scrollThreshold;
+            toplink.classList.toggle("hidden", !shown);
+            scrollTicking = false;
+        });
+    }, { passive: true });
+
+</script>
+<script>
+    document.getElementById("theme-toggle").addEventListener("click", () => {
+        const html = document.querySelector("html");
+        if (html.dataset.theme === "dark") {
+            html.dataset.theme = 'light';
+            localStorage.setItem("pref-theme", 'light');
+        } else {
+            html.dataset.theme = 'dark';
+            localStorage.setItem("pref-theme", 'dark');
+        }
+    })
+
+</script>
+</body>
+
+</html>
